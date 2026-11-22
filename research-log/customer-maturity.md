@@ -30,3 +30,13 @@ Items met status `nieuw` zijn nog niet besproken met Paul.
 **Bron:** ManagementSite (Bert Overbeek) · 14 november 2026
 **Kern:** Overbeek is enige beheerder van zijn zakelijke Microsoft 365-account en wordt buitengesloten wanneer de koppeling met Authenticator stukloopt: inloggen vraagt goedkeuring in de app, en opnieuw koppelen vraagt inloggen. Bellen brengt hem bij een geautomatiseerd systeem dat vragen stelt maar hem niet doorverbindt met een mens. Microsoft kent de situatie en heeft een herstelprocedure, maar die vraagt een ticket via het beheerportaal waar hij niet in komt. Zijn punt: de beveiliging is terecht, maar de uitweg moet bereikbaar zijn voor een legitieme klant.
 **Opmerking:** gebruikt als uitsmijter in de digest van 15 november; kern gecorrigeerd na lezing van het artikel (16 nov).
+
+## 2026-11-22 — [Nederlander kiest veel liever voor batterij dan gascentrale om het overvolle stroomnet te redden](https://solarmagazine.nl/nieuws-zonne-energie/i45391/nederlander-kiest-veel-liever-voor-batterij-dan-gascentrale-om-het-overvolle-stroomnet-te-redden)
+**Status:** nieuw
+**Bron:** Solar & Storage Magazine, flitspeiling Ipsos I&O voor EZK · 20 november 2026
+**Kern:** n=2.266. Netuitbreiding 67%, batterijen 42%, gascentrales 16%. Bereidheid eigen zonnestroom te gebruiken van 30% (jan 2025) naar 46%. Slechts 13% wil een HEMS kopen. Bezitters van panelen/batterijen/warmtepompen kiezen vaker automatisering.
+
+## 2026-11-22 — ['Sorry, meneer, het is onze fout'](https://www.managementsite.nl/gek-op-klanten/sorry-meneer-het-is-onze-fout)
+**Status:** nieuw
+**Bron:** ManagementSite (Bert Overbeek) · 14 november 2026
+**Kern:** Uitsmijter. Winkel levert per ongeluk een duurdere wasmachine buiten de actie, erkent de fout, laat de klant de machine houden en geeft alsnog het beloofde cadeau. Tegenbeeld van de Microsoft-column van week 46.

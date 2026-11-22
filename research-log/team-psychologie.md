@@ -27,3 +27,8 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Status:** nieuw
 **Bron:** Harvard Business Review (Zach Mercurio) · 12 november 2026
 **Kern:** AI kan het gevoel van ‘ertoe doen’ (mattering) uithollen, ook zonder dat banen verdwijnen: gezien en gehoord worden, bevestigd worden in je sterke kanten en nodig zijn. Onderbouwing uit onderzoek van anderen: wie AI vraagt in plaats van een collega voelt zich bijna half zo vaak van belang; 13% minder eigen ideeën bij een slogan waarvan men dacht dat AI hem maakte. Volledig gelezen via door Paul aangeleverde tekst (16 nov).
+
+## 2026-11-22 — [How AI Is Changing the Way Employees Spend Time at Work](https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx)
+**Status:** nieuw
+**Bron:** Gallup (Andy Kemp) · 16 november 2026
+**Kern:** Gallup Panel, n=21.648 werkende Amerikanen, augustus 2026. 32% gebruikt AI frequent; 88% van hen zegt dat hun tijdsbesteding veranderde (minder informatie zoeken 52%, schrijven 47%). Samenwerken met collega's en klanten blijft grotendeels gelijk. 36% van frequente gebruikers ervaart hogere outputverwachtingen, 33% voelt druk om AI te gebruiken.

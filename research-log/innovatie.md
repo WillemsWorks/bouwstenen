@@ -51,3 +51,8 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Bron:** Solar & Storage Magazine · 5 november 2026
 **Kern:** Techniek Nederland bood het plan TCO0.500 aan de minister aan, met als doel de levensduurkosten van warmtepompen voor woningcorporaties te halveren. Drie pijlers: AI-ondersteuning voor installateurs bij voorbereiding, uitvoering en storingen; datagedreven onderhoud in plaats van vaste intervallen; en draaien wanneer het net ruimte heeft. Installateurs, fabrikanten, corporaties en een netbeheerder werken samen met TNO als coördinator. Voorganger TDI500 halveerde de installatietijd van een hybride warmtepomp al van 32 naar 16 uur.
 **Reden:** Ambitie zonder budget, planning, nulmeting of bronnen; niet concreet genoeg (review 16 nov).
+
+## 2026-11-22 — [Warmtepomp goedkoper door lagere installatiekosten](https://www.installatie.nl/nieuws/warmtepomp-goedkoper-door-lagere-installatiekosten/)
+**Status:** nieuw
+**Bron:** Installatie.nl (Tessa Nederhoff), onderzoek CBS en RVO · 11 november 2026
+**Kern:** RVO analyseerde 1.635 ISDE-facturen (steekproef CBS). Inflatiegecorrigeerd daalde de prijs incl. installatie 2023-2025 met 14%, de kale apparaatprijs bleef vrijwel gelijk; lucht-water van 6.100 naar 5.200 euro (prijspeil 2021). Meest aangevraagde model 47% goedkoper. ISDE-aanvragen van 101.883 naar 73.309.

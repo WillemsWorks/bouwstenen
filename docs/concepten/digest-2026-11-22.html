@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex">
+  <meta charset="UTF-8">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kennisbank Digest — Week 47, 2026 — Bouwstenen van Paul Willems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.cdnfonts.com/css/bdo-grotesk" rel="stylesheet">
+  <style>
+    :root {
+      --lime:        #C4FF48;
+      --lime-light:  #F6FFE4;
+      --purple-light:#D1D1FF;
+      --purple-dark: #3A2E59;
+      --white:       #FFFFFF;
+      --ink:         #1A1816;
+      --ink-mid:     #5A5560;
+      --border:      #E4E0EE;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'BDO Grotesk', sans-serif;
+      font-weight: 300;
+      background: var(--white);
+      color: var(--ink);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    .topbar a:hover { text-decoration: underline; }
+
+    .doc-header {
+      background: var(--purple-dark);
+      color: var(--white);
+      padding: 56px 48px 48px;
+    }
+    .doc-header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .doc-label {
+      display: inline-block;
+      background: var(--lime);
+      color: var(--purple-dark);
+      font-family: 'Sora', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 2px;
+      margin-bottom: 20px;
+    }
+
+    .doc-title {
+      font-family: 'Sora', sans-serif;
+      font-weight: 600;
+      font-size: 40px;
+      line-height: 1.15;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .doc-subtitle {
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--purple-light);
+      max-width: 600px;
+      margin-bottom: 32px;
+      line-height: 1.65;
+    }
+
+    .doc-meta {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: rgba(255,255,255,0.5);
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 20px;
+    }
+    .doc-meta strong { color: var(--purple-light); font-weight: 500; }
+
+    .disclaimer {
+      background: var(--lime-light);
+      border-left: 4px solid var(--lime);
+      padding: 16px 24px;
+      font-size: 13px;
+      color: var(--ink-mid);
+      max-width: 860px;
+      margin: 36px auto;
+    }
+    .disclaimer p + p { margin-top: 6px; }
+    .disclaimer a {
+      color: var(--purple-dark);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .disclaimer a:hover { text-decoration: underline; }
+
+    .doc-content {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 48px 80px;
+    }
+
+    .doc-content h1 { display: none; }
+
+    .doc-content h2 {
+      font-family: 'Sora', sans-serif;
+      font-weight: 600;
+      font-size: 22px;
+      color: var(--purple-dark);
+      margin: 52px 0 4px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--lime);
+    }
+    .doc-content h2 a {
+      color: var(--purple-dark);
+      text-decoration: none;
+    }
+    .doc-content h2 a:hover { text-decoration: underline; }
+
+    .doc-content p { margin-bottom: 16px; }
+    .doc-content strong { font-weight: 500; color: var(--ink); }
+
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+
+    .doc-footer {
+      background: var(--purple-dark);
+      color: rgba(255,255,255,0.45);
+      padding: 28px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-family: 'Sora', sans-serif;
+    }
+    .doc-footer a {
+      color: var(--lime);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .doc-footer a:hover { text-decoration: underline; }
+
+    .digest-eyebrow {
+      font-family: 'Sora', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--purple-dark);
+      opacity: 0.55;
+      margin-bottom: 4px;
+    }
+    .digest-meta-line {
+      font-size: 13px;
+      font-style: italic;
+      color: var(--ink-mid);
+      margin-bottom: 10px;
+    }
+    .digest-gov-link {
+      display: inline-block;
+      font-family: 'Sora', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--purple-dark);
+      background: var(--purple-light);
+      padding: 4px 10px;
+      border-radius: 3px;
+      margin-bottom: 16px;
+    }
+    .digest-tip {
+      border-left: 3px solid var(--lime);
+      background: var(--lime-light);
+      padding: 14px 20px;
+      margin: 4px 0 8px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .digest-tip strong { color: var(--purple-dark); }
+    .digest-source-link {
+      font-family: 'Sora', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--purple-dark);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .digest-source-link:hover { text-decoration: underline; }
+
+    /* Cluster-koptekst */
+    .cluster-heading {
+      font-family: 'Sora', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-mid);
+      margin: 56px 0 28px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .cluster-heading::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* Topnav */
+    .topnav {
+      background: var(--purple-dark);
+      border-bottom: 1px solid rgba(196,255,72,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .topnav-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 48px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .topnav-logo img { display: block; }
+    .topnav-links { display: flex; gap: 4px; align-items: center; }
+    .topnav-link {
+      font-family: 'Sora', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 4px;
+      transition: color 0.12s, background 0.12s;
+    }
+    .topnav-link:hover,
+    .topnav-link.active {
+      color: var(--lime);
+      background: rgba(196,255,72,0.07);
+    }
+    .topnav-dropdown { position: relative; }
+    .topnav-dropdown-toggle {
+      font-family: 'Sora', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 4px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      transition: color 0.12s, background 0.12s;
+      user-select: none;
+    }
+    .topnav-dropdown-toggle:hover,
+    .topnav-dropdown-toggle.active {
+      color: var(--lime);
+      background: rgba(196,255,72,0.07);
+    }
+    .topnav-dropdown-toggle svg { width: 10px; height: 10px; transition: transform 0.15s; }
+    .topnav-dropdown.open .topnav-dropdown-toggle svg { transform: rotate(180deg); }
+    .topnav-dropdown-menu {
+      display: none;
+      position: absolute;
+      top: calc(100% + 8px);
+      right: 0;
+      background: var(--purple-dark);
+      border: 1px solid rgba(196,255,72,0.2);
+      border-radius: 6px;
+      min-width: 180px;
+      padding: 6px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+    }
+    .topnav-dropdown.open .topnav-dropdown-menu { display: block; }
+    .topnav-dropdown-item {
+      display: block;
+      font-family: 'Sora', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.65);
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 4px;
+      transition: color 0.12s, background 0.12s;
+    }
+    .topnav-dropdown-item:hover,
+    .topnav-dropdown-item.active {
+      color: var(--lime);
+      background: rgba(196,255,72,0.07);
+    }
+    .topnav-dropdown-item-label {
+      font-size: 10px;
+      color: rgba(255,255,255,0.3);
+      display: block;
+      margin-top: 1px;
+    }
+
+    @media (max-width: 640px) {
+      .topnav-inner { padding: 0 20px; }
+      .doc-header, .doc-footer { padding-left: 20px; padding-right: 20px; }
+      .doc-content { padding-left: 20px; padding-right: 20px; }
+      .disclaimer { margin-left: 20px; margin-right: 20px; }
+      .doc-title { font-size: 28px; }
+      .doc-footer { flex-direction: column; gap: 10px; text-align: center; }
+    }
+  </style>
+<link rel="stylesheet" href="/bouwstenen/assets/site-theme.css">
+</head>
+<body>
+  <nav class="topnav">
+    <div class="topnav-inner">
+      <a href="/" class="topnav-logo" aria-label="WillemsWorks, naar de website">
+        <svg viewBox="0 0 31.081 25" aria-hidden="true"><path fill="#3a2e59" d="M20.197 15.584c.397-.452 1.137-.06.98.519l-2.188 8.106c-.145.534.489.935.916.581l10.972-9.099a.6.6 0 0 0 .169-.628L26.129 1.74c-.191-.519-.942-.486-1.086.048l-2.437 9.025c-.118.437-.681.567-.981.226L12.079.195c-.347-.394-1-.151-1 .372v5.717c0 .452-.509.722-.888.47L.889.56C.452.269-.116.672.021 1.177L6.245 24.23c.137.505.831.572 1.063.103l2.689-5.436c.266-.539 1.082-.351 1.082.249v5.287c0 .523.653.766 1 .372z"/></svg>
+      willemsworks
+      </a>
+      <div class="topnav-links">
+        <a href="../index.html" class="topnav-link">Bouwstenen</a>
+        <a href="../digest.html" class="topnav-link active">Weekly Digest</a>
+      </div>
+    </div>
+  </nav>
+
+    <div class="doc-header">
+    <div class="doc-header-inner">
+      <span class="doc-label">Kennisbank digest &middot; concept</span>
+      <h1 class="doc-title">Week 47 &middot; 22 november 2026</h1>
+      <p class="doc-subtitle">Experimenteren zonder verankeren in de technieksector, AI en werkdruk, centralisatie na fusies, goedkopere warmtepompen en wat burgers vinden van netcongestie, met als uitsmijter een winkel die een fout netjes oplost &mdash; 5 items en een uitsmijter.</p>
+      <div class="doc-meta">
+        <span><strong>Editie</strong> Week 47, 2026</span>
+        <span><strong>Items</strong> 5 + uitsmijter</span>
+        <span><strong>Gegenereerd</strong> 22 november 2026</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="disclaimer">
+    <p>Deze digest is automatisch samengesteld vanuit bronnen die relevant zijn voor de bouwstenen van Paul Willems. De samenvattingen zijn door AI opgesteld en ter illustratie bedoeld; raadpleeg de originele bronnen voor besluitvorming.</p>
+  </div>
+
+  <div class="doc-content">
+
+    <div class="cluster-heading">Verandering &amp; Leiderschap</div>
+    <div class="digest-item">
+      <div class="digest-eyebrow">VerkennenVerankeren &middot; Technologie verankeren in de installatiebranche</div>
+      <h2><a href="https://www.technieknederland.nl/nieuws/hoe-ver-is-de-technieksector-met-ai-en-robotisering/" target="_blank">Hoe ver is de technieksector met AI, robotisering en industrialisatie?</a></h2>
+      <p class="digest-meta-line">Onderzoek van Techniek Nederland en Wij Techniek &middot; 12 november 2026 &middot; Gelezen: volledig</p>
+      <span class="digest-gov-link">Bouwsteen: VerkennenVerankeren</span>
+      <p>De eerste Maturity Scan van Techniek Nederland en Wij Techniek (208 volledig ingevulde vragenlijsten; werving en steekproef niet beschreven) geeft de sector een totaalscore van 30,3 op 100. AI scoort het hoogst (41,7; 76,4% gebruikt AI regelmatig of dagelijks), industrialisatie 25,8 en robotisering 19,0 (6,3% gebruikt het regelmatig). De hoofdconclusie: bedrijven zien kansen, maar slagen er slecht in nieuwe technologie structureel te maken en meten de resultaten onvoldoende. Gevraagd wordt vooral om kennisdeling (71,6%) en praktische stappenplannen (53,8%); grotere bedrijven zijn verder dan kleine. <a href="https://www.technieknederland.nl/nieuws/hoe-ver-is-de-technieksector-met-ai-en-robotisering/" target="_blank" class="digest-source-link">&rarr; bron</a></p>
+      <div class="digest-tip">&#128161; <strong>Toepassing:</strong> De kloof tussen veel experimenteren en weinig verankeren is precies de scheidslijn uit VerkennenVerankeren. Bruikbaar als openingsvraag bij een installateur: welke AI-toepassing is bij jullie al vast werk, en hoe meten jullie wat die oplevert?</div>
+    </div>
+
+    <hr>
+
+    <div class="cluster-heading">Team &amp; Mensen</div>
+    <div class="digest-item">
+      <div class="digest-eyebrow">TeamPsychologie &middot; AI en werkdruk</div>
+      <h2><a href="https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx" target="_blank">How AI Is Changing the Way Employees Spend Time at Work</a></h2>
+      <p class="digest-meta-line">Gallup (Andy Kemp) &middot; 16 november 2026 &middot; Gelezen: volledig</p>
+      <span class="digest-gov-link">Bouwsteen: TeamPsychologie</span>
+      <p>Gallup ondervroeg in augustus 2026 21.648 werkende Amerikanen (Gallup Panel, foutmarge &plusmn;0,9 procentpunt). 32% gebruikt AI een paar keer per week of vaker; van die frequente gebruikers zegt 88% dat AI hun tijdsbesteding heeft veranderd, vooral minder tijd aan informatie verzamelen (52%) en schrijven (47%). De tijd voor samenwerken met collega&rsquo;s (78%) en klanten (82%) blijft voor de meesten gelijk. 36% van de frequente gebruikers vindt dat AI de verwachtingen over dagelijkse output heeft verhoogd en 33% voelt druk om AI te gebruiken; Gallup concludeert dat het bewijs voor veranderde prestatienormen nog beperkt is. <a href="https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx" target="_blank" class="digest-source-link">&rarr; bron</a></p>
+      <div class="digest-tip">&#128161; <strong>Toepassing:</strong> Bruikbaar in een teamsessie over AI: vraag niet alleen wat het oplevert, maar ook of mensen zich vrij voelen om te zeggen dat ze AI niet (willen) gebruiken. Die druk van een op de drie is een signaal voor psychologische veiligheid.</div>
+    </div>
+
+    <hr>
+
+    <div class="digest-item">
+      <div class="digest-eyebrow">Organisatie &middot; Centralisatie en eigenaarschap</div>
+      <h2><a href="https://www.managementsite.nl/hoe-organisaties-door-hun-streven-naar-efficientie" target="_blank">Hoe organisaties door hun streven naar efficiëntie, verliezen wat hen succesvol maakt</a></h2>
+      <p class="digest-meta-line">ManagementSite (Roy van den Anker) &middot; 19 november 2026 &middot; Gelezen: volledig &middot; Column, geen data</p>
+      <span class="digest-gov-link">Bouwsteen: Organisatie</span>
+      <p>Van den Anker beschrijft vanuit zijn eigen loopbaan hoe organisaties na fusies en centralisatie het lokale eigenaarschap kwijtraken: een bloemetje voor een trouwe klant vraagt goedkeuring, een lokale sponsoring moet via het hoofdkantoor en een groothandel in Enschede moet een landelijk assortiment voeren. Volgens hem is niet het centraliseren van ondersteunende functies het probleem, maar het centraliseren van beslissingen. Hij verwijst naar de zelfdeterminatietheorie van Deci en Ryan en stelt het subsidiariteitsbeginsel voor: beslis op het laagste niveau waar dat verantwoord kan. Het is een opiniestuk zonder onderzoek. <a href="https://www.managementsite.nl/hoe-organisaties-door-hun-streven-naar-efficientie" target="_blank" class="digest-source-link">&rarr; bron</a></p>
+      <div class="digest-tip">&#128161; <strong>Toepassing:</strong> Bruikbaar bij een organisatieontwerp na een overname: maak per beslissing expliciet op welk niveau die ligt, en zet in de business case naast de synergievoordelen ook wat het verlies aan lokaal eigenaarschap kost.</div>
+    </div>
+
+    <hr>
+
+    <div class="cluster-heading">Innovatie &amp; Marketing</div>
+    <div class="digest-item">
+      <div class="digest-eyebrow">Innovatie &middot; Warmtepomp en installatiekosten</div>
+      <h2><a href="https://www.installatie.nl/nieuws/warmtepomp-goedkoper-door-lagere-installatiekosten/" target="_blank">Warmtepomp goedkoper door lagere installatiekosten</a></h2>
+      <p class="digest-meta-line">Installatie.nl (Tessa Nederhoff), over onderzoek van CBS en RVO &middot; 11 november 2026 &middot; Gelezen: volledig</p>
+      <span class="digest-gov-link">Bouwsteen: Innovatie</span>
+      <p>RVO analyseerde 1.635 facturen van ISDE-subsidieaanvragen uit een steekproef van CBS. Gecorrigeerd voor inflatie daalde de prijs van een warmtepomp inclusief installatie tussen 2023 en 2025 met 14%, terwijl de kale apparaatprijs vrijwel gelijk bleef; bij lucht-waterwarmtepompen ging het gemiddeld van 6.100 naar 5.200 euro (prijspeil 2021). Het meest aangevraagde model was met 3.500 euro inclusief installatie 47% goedkoper dan de rest. Het aantal ISDE-aanvragen daalde in dezelfde periode van 101.883 naar 73.309; het artikel legt geen verband tussen prijs en volume. <a href="https://www.installatie.nl/nieuws/warmtepomp-goedkoper-door-lagere-installatiekosten/" target="_blank" class="digest-source-link">&rarr; bron</a></p>
+      <div class="digest-tip">&#128161; <strong>Toepassing:</strong> Een harde onderbouwing dat de kostendaling vooral uit het installatieproces komt, niet uit het apparaat. Bruikbaar in een gesprek met een fabrikant of installateur over waar de volgende besparing zit: in het product of in de manier van installeren.</div>
+    </div>
+
+    <hr>
+
+    <div class="cluster-heading">Commercie &amp; Klant</div>
+    <div class="digest-item">
+      <div class="digest-eyebrow">CustomerMaturity &middot; Burgers en netcongestie</div>
+      <h2><a href="https://solarmagazine.nl/nieuws-zonne-energie/i45391/nederlander-kiest-veel-liever-voor-batterij-dan-gascentrale-om-het-overvolle-stroomnet-te-redden" target="_blank">Nederlander kiest veel liever voor batterij dan gascentrale om het overvolle stroomnet te redden</a></h2>
+      <p class="digest-meta-line">Solar &amp; Storage Magazine (Els Stultiens), over een flitspeiling van Ipsos I&amp;O in opdracht van het ministerie van EZK &middot; 20 november 2026 &middot; Gelezen: volledig</p>
+      <span class="digest-gov-link">Bouwsteen: CustomerMaturity (backlog)</span>
+      <p>Ipsos I&amp;O ondervroeg 2.266 Nederlanders van 18 jaar en ouder over netcongestie; de onderzoeksmethode noemt het artikel verder niet. Netuitbreiding wordt het vaakst als beste oplossing gezien (67%), batterijen volgen (42%) en gascentrales komen als laatste (16%). De bereidheid om eigen zonnestroom zelf te gebruiken steeg van 30% (januari 2025) naar 46%. Tegelijk wil slechts 13% een energiemanagementsysteem (HEMS) kopen, nauwelijks meer dan vorig jaar; bezitters van zonnepanelen, batterijen, warmtepompen of laadpalen kiezen vaker voor batterijen en automatisering. <a href="https://solarmagazine.nl/nieuws-zonne-energie/i45391/nederlander-kiest-veel-liever-voor-batterij-dan-gascentrale-om-het-overvolle-stroomnet-te-redden" target="_blank" class="digest-source-link">&rarr; bron</a></p>
+      <div class="digest-tip">&#128161; <strong>Toepassing:</strong> Laat goed zien hoe ver de klant is: de bereidheid groeit, maar de stap naar een systeem dat het zelf regelt maakt nog weinig mensen. Bruikbaar als vraag aan een installateur: verkoop je de HEMS als product, of als oplossing voor iets wat de klant al wil?</div>
+    </div>
+
+    <hr>
+
+    <div class="cluster-heading">Uitsmijter</div>
+    <div class="digest-item">
+      <div class="digest-eyebrow">Lichtvoetig voorbeeld &middot; Een fout netjes oplossen</div>
+      <h2><a href="https://www.managementsite.nl/gek-op-klanten/sorry-meneer-het-is-onze-fout" target="_blank">&lsquo;Sorry, meneer, het is onze fout&rsquo;</a></h2>
+      <p class="digest-meta-line">ManagementSite (Bert Overbeek) &middot; 14 november 2026 &middot; Gelezen: volledig</p>
+      <span class="digest-gov-link">Bouwsteen: CustomerMaturity (backlog)</span>
+      <p>Overbeek koopt bij een elektronicawinkel in Leersum een wasmachine met een stofzuiger als actiecadeau, maar de site van Miele blijft zijn serienummer weigeren. Terug in de winkel blijkt dat hij per ongeluk een 200 euro duurdere machine met een andere productcode heeft gekregen, die buiten de actie viel. De winkel zegt &lsquo;onze fout, meneer&rsquo;, laat hem de duurdere machine houden en geeft alsnog de beloofde stofzuiger. Hij zet het af tegen zijn onopgeloste Microsoft-probleem van een eerdere column. <a href="https://www.managementsite.nl/gek-op-klanten/sorry-meneer-het-is-onze-fout" target="_blank" class="digest-source-link">&rarr; bron</a></p>
+      <div class="digest-tip">&#128161; <strong>Toepassing:</strong> Het tegenbeeld van vorige week: hier is wél iemand die de klant opvangt als het proces faalt. Bruikbaar als duo-voorbeeld in een klantreisgesprek.</div>
+    </div>
+
+  </div>
+
+  <footer class="doc-footer">
+    <span>Samengesteld met AI, gecureerd door Paul Willems &middot; 22 november 2026 &middot; Bouwstenen</span>
+    <a href="../digest.html">&larr; Alle edities</a>
+  </footer>
+  <script>
+    document.querySelectorAll(".topnav-dropdown-toggle").forEach(toggle => {
+      toggle.addEventListener("click", e => {
+        e.stopPropagation();
+        toggle.closest(".topnav-dropdown").classList.toggle("open");
+      });
+    });
+    document.addEventListener("click", () => {
+      document.querySelectorAll(".topnav-dropdown").forEach(d => d.classList.remove("open"));
+    });
+  </script>
+</body>
+</html>

@@ -39,3 +39,8 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Status:** nieuw
 **Bron:** Harvard Business Review (Evgeny Kaganer & Christoph Loch, IESE Business School) · september/oktober 2026
 **Kern:** Starre transformatieprogramma's mislukken doordat ze uitgaan van vaste doelen en tijdlijnen. Een portfolio-aanpak met vier typen — pilots, opties, gevestigde verbeteringen en ventures — laat organisaties voortdurend leren en bijsturen. De bestemming van een transformatie staat nooit echt vast: ze wordt herhaaldelijk opnieuw gekalibreerd op basis van wat de organisatie in de praktijk leert.
+
+## 2026-11-22 — [Hoe ver is de technieksector met AI, robotisering en industrialisatie?](https://www.technieknederland.nl/nieuws/hoe-ver-is-de-technieksector-met-ai-en-robotisering/)
+**Status:** nieuw
+**Bron:** Techniek Nederland en Wij Techniek · 12 november 2026
+**Kern:** Eerste Maturity Scan (208 volledige vragenlijsten): totaalscore 30,3/100; AI 41,7 (76,4% gebruikt AI regelmatig/dagelijks), industrialisatie 25,8, robotisering 19,0. Bedrijven zien kansen maar maken technologie niet structureel en meten resultaten onvoldoende. Vraag naar kennisdeling (71,6%) en stappenplannen (53,8%); volledig rapport 'Van experimenteren naar verankeren' via download (niet gelezen).
