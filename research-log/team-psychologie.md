@@ -32,3 +32,4 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Status:** nieuw
 **Bron:** Gallup (Andy Kemp) · 16 november 2026
 **Kern:** Gallup Panel, n=21.648 werkende Amerikanen, augustus 2026. 32% gebruikt AI frequent; 88% van hen zegt dat hun tijdsbesteding veranderde (minder informatie zoeken 52%, schrijven 47%). Samenwerken met collega's en klanten blijft grotendeels gelijk. 36% van frequente gebruikers ervaart hogere outputverwachtingen, 33% voelt druk om AI te gebruiken.
+**Opmerking:** Paul (22 nov): interessant in combinatie met de Maturity Scan van Techniek Nederland (zie verkennen-verankeren.md); mogelijke post.

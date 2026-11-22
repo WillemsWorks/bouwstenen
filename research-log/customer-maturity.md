@@ -35,8 +35,11 @@ Items met status `nieuw` zijn nog niet besproken met Paul.
 **Status:** nieuw
 **Bron:** Solar & Storage Magazine, flitspeiling Ipsos I&O voor EZK · 20 november 2026
 **Kern:** n=2.266. Netuitbreiding 67%, batterijen 42%, gascentrales 16%. Bereidheid eigen zonnestroom te gebruiken van 30% (jan 2025) naar 46%. Slechts 13% wil een HEMS kopen. Bezitters van panelen/batterijen/warmtepompen kiezen vaker automatisering.
+**Opmerking:** Paul (22 nov): heel interessant, omdat maar 13% een HEMS wil kopen en dat aansluit op zijn eerdere verhaal over wat Tibber met zijn stroomrekening doet. Die combinatie wordt een nieuw artikel, mogelijk het eerstvolgende (zie backlog).
+
 
 ## 2026-11-22 — ['Sorry, meneer, het is onze fout'](https://www.managementsite.nl/gek-op-klanten/sorry-meneer-het-is-onze-fout)
 **Status:** nieuw
 **Bron:** ManagementSite (Bert Overbeek) · 14 november 2026
 **Kern:** Uitsmijter. Winkel levert per ongeluk een duurdere wasmachine buiten de actie, erkent de fout, laat de klant de machine houden en geeft alsnog het beloofde cadeau. Tegenbeeld van de Microsoft-column van week 46.
+**Opmerking:** Paul (22 nov): mag blijven als uitsmijter.

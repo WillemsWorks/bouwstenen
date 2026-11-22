@@ -31,6 +31,7 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Kern:** Organisaties die AI-agents inzetten moeten die net zo strategisch managen als menselijk talent — met eigenaarschap, prestatiemonitoring en integratie in werkprocessen. Succesvolle AI-inbedding vereist herontworpen werk, gerichte talentinvestering en een open dialoog over het 'waarom' achter AI-initiatieven. Leiders die AI zelf begrijpen en cognitief welzijn bespreekbaar maken, realiseren bredere organisatorische acceptatie.
 
 ## 2026-11-22 — [Hoe organisaties door hun streven naar efficiëntie, verliezen wat hen succesvol maakt](https://www.managementsite.nl/hoe-organisaties-door-hun-streven-naar-efficientie)
-**Status:** nieuw
+**Status:** afgewezen
 **Bron:** ManagementSite (Roy van den Anker) · 19 november 2026
 **Kern:** Column zonder data: na fusies en centralisatie verdwijnt lokaal eigenaarschap. Niet het centraliseren van ondersteuning, maar van beslissingen is het probleem. Verwijst naar Deci en Ryan; stelt subsidiariteit voor. Business cases tellen synergie maar niet het verlies aan eigenaarschap.
+**Reden:** Geen data en schrijft op dezelfde manier als Paul zelf; voegt niets toe aan de kennisbank (review 22 nov). Het feit dat Paul bij ManagementSite zelf zou kunnen publiceren (abonnement, drie keer per jaar) staat als apart punt in de backlog.
