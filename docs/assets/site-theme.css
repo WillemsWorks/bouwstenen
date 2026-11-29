@@ -92,3 +92,12 @@ h1, h2, h3, .doc-title, .hero h1 { font-family: "PP Formula Extended", "Sora", s
 .disclaimer { max-width: var(--col-w); }
 .doc-content { max-width: calc(var(--col-w) + 96px); }
 .doc-follow { max-width: var(--col-w); }
+
+/* Smalle schermen: disclaimer, tekst en auteursblok even breed als menubalk en hero (16px marge), tekst uitgelijnd met de herotekst */
+@media (max-width: 1140px) {
+  .disclaimer, .doc-follow { max-width: none; width: auto; margin-left: 16px; margin-right: 16px; }
+  .doc-content { max-width: none; width: auto; margin-left: 16px; margin-right: 16px; padding-left: 48px; padding-right: 48px; }
+}
+@media (max-width: 640px) {
+  .doc-content { padding-left: 20px; padding-right: 20px; }
+}
