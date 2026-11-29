@@ -30,10 +30,11 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 
 ---
 
-## 2026-11-29 — [U.S. employee engagement falls below 30% for first time in 15 years](https://www.journalofaccountancy.com/news/2026/nov/u-s-employee-engagement-falls-below-30-for-first-time-in-15-years/)
+## 2026-11-29 — [U.S. Employee Engagement Below 30% for First Time in 15 Years](https://www.gallup.com/workplace/716117/employee-engagement-below-30-first-time-years.aspx)
 **Status:** nieuw
-**Bron:** Journal of Accountancy (secundaire bron, over Gallup) · 6 november 2026
-**Kern:** In het derde kwartaal van 2026 was 29% van de Amerikaanse werknemers betrokken bij het werk, tegen 31% een kwartaal eerder en het laagste niveau sinds 2011; 18% was actief onthecht. Organisaties die veel AI-gebruik combineren met een duidelijke AI-strategie en actieve steun van de manager komen op 53% betrokkenheid; een vergelijkingscijfer noemt het artikel niet. Gallup wijst steun van de manager aan als de factor die het sterkst met betrokkenheid samenhangt, terwijl de betrokkenheid van managers zelf tussen 2022 en 2025 negen procentpunt daalde. Steekproef en meetmethode staan niet in het artikel.
+**Bron:** Gallup (Jim Harter) · 28 oktober 2026
+**Kern:** In het derde kwartaal van 2026 was 29% van de Amerikaanse werknemers betrokken bij het werk, twee punten minder dan een kwartaal eerder en het laagste niveau sinds 2011 (Gallup Panel, 21.648 volwassenen, 5 tot 19 augustus). Twee basiszaken zakten: het aandeel dat goed weet wat er van hem verwacht wordt (van 49% in de eerste helft van 2026 naar 46%) en dat sterk ervaart dat iemand op het werk om hem geeft (van 40% naar 37%). De voorsprong in betrokkenheid bij organisaties die AI hebben ingevoerd, kromp bij volledige thuiswerkers van 5 naar 2 punten en bij hybride werkers van 8 naar 3; op locatie ging die van 4 naar 5. Gallup claimt geen oorzakelijk verband. In een eerdere analyse (juli) was de betrokkenheid 53% waar veelvuldig AI-gebruik, een helder plan en steun van de manager samenkwamen.
+**Opmerking:** Eerst via Journal of Accountancy opgenomen; na lezing van de Gallup-pagina gecorrigeerd. Paul (29 nov): erg interessant door de koppeling aan AI, mogelijk LinkedIn-post.
 
 <!-- Nieuwe items worden hierboven toegevoegd door de weekly digest-taak -->
 
