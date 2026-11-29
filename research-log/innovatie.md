@@ -27,6 +27,7 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Status:** nieuw
 **Bron:** SiRM · rapport 16 november 2026, gepubliceerd 20 november 2026
 **Kern:** Dreigt het stroomnet in een gebied vol te raken, dan komen nieuwe aanvragen in een wachtrij en rekent de netbeheerder uit hoeveel ruimte toch vrij te maken is. Die berekening leunt op een voorspelling van hoe snel de vraag groeit. SiRM rekende 278 gebieden opnieuw door met groei die later op gang komt en trager gaat: in ongeveer 40 tot 60% van de onderzochte regionale gebieden wordt de aanwezige capaciteit van het regionale net dan niet meer overschreden, goed voor naar schatting 0,9 tot 1,1 GW extra ruimte. Direct beschikbaar is die niet: Netbeheer Nederland noemt het een modeluitkomst die per locatie getoetst moet worden, en SiRM zelf zegt dat het niet landelijk door te trekken is. Het onderzoek is betaald door zeven organisaties, waaronder Techniek Nederland, Energie-Nederland en VNO-NCW.
+**Opmerking:** Review Paul (29 nov): blijft staan, maar grote netcongestievraagstukken vallen grotendeels buiten zijn praktijk. Hij ziet vooral de schaarstepsychologie (ruim inkopen bij schaarste versterkt die schaarste) als interessant concept; het SiRM-rapport onderzoekt dat gedrag niet.
 
 <!-- Nieuwe items worden hierboven toegevoegd door de weekly digest-taak -->
 
