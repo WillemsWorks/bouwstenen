@@ -13,6 +13,7 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Status:** nieuw
 **Bron:** Installatie.nl, over Vereniging Eigen Huis · 26 november 2026
 **Kern:** Het in augustus geopende meldpunt van Vereniging Eigen Huis ontving in ruim drie maanden 959 meldingen over de verkoop van thuisbatterijen, warmtepompen en isolatie. Bijna vier op de tien gaan over misleiding of verkoopdruk en bijna een op de zes over annuleren, bedenktijd of terugbetaling; bij 10% pakte de aankoop financieel ongunstiger uit dan de verkoper had beloofd. Het is een telling van klachten, geen representatief onderzoek. Eigen Huis wil een verbod op telefonische verkoop en verkoop aan de deur.
+**Opmerking:** Paul (29 nov): goed weetje, mag blijven.
 
 <!-- Nieuwe items worden hierboven toegevoegd door de weekly digest-taak -->
 

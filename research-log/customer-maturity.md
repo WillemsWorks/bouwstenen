@@ -45,7 +45,8 @@ Items met status `nieuw` zijn nog niet besproken met Paul.
 **Opmerking:** Paul (22 nov): mag blijven als uitsmijter.
 
 ## 2026-11-29 — [Mind the gap! Barrières, versnellers en beïnvloeders op de klantreis van woningverduurzaming](https://www.tweedekamer.nl/downloads/document?id=2026D58019)
-**Status:** nieuw
+**Status:** afgewezen
 **Bron:** Muzus, voor het ministerie van BZK · rapport juli 2026, Kamerbijlage 16 november 2026
 **Kern:** Muzus voerde van februari tot juni 2026 diepte-interviews met 20 woningeigenaren, VvE-leden en particuliere verhuurders. Uiteenlopende offertes en beperkt vertrouwen in aanbieders komen naar voren als drempels bij de warmtepomp, en de wens voor een onafhankelijke offertecheck keert in de gesprekken breed terug. Het rapport merkt op dat zo’n publieke voorziening nu niet bestaat. De interviews zijn kwalitatief en leveren geen landelijke percentages op.
-**Opmerking:** 73%-cijfer verwijderd: komt uit I&O Research, veldwerk augustus 2022, n=307 die in de vijf jaar daarvoor hun verwarming vervingen; de toevoeging dat dan weer een cv-ketel wordt geplaatst staat niet in die bron. Review Paul (29 nov): blijft staan, maar niet super sterk. De zin dat installateurs niet uit zichzelf een warmtepomp aanbieden (rapport p.59) steunt op Novi Mores 2026; die studie is niet zelf gelezen.
+**Opmerking:** 73%-cijfer verwijderd: komt uit I&O Research, veldwerk augustus 2022, n=307 die in de vijf jaar daarvoor hun verwarming vervingen; de toevoeging dat dan weer een cv-ketel wordt geplaatst staat niet in die bron. Review Paul (29 nov): niet super sterk. De zin dat installateurs niet uit zichzelf een warmtepomp aanbieden (rapport p.59) steunt op Novi Mores 2026; die studie is niet zelf gelezen.
+**Reden:** Niet super sterk; na de toelichting op de installateursclaim niet in de digest geplaatst (review Paul, 29 nov).
