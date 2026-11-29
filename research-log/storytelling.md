@@ -36,4 +36,9 @@ hetzelfde; het verschil zit in de emotionele afronding, niet in de structuur.
 een aantekening dat "Moraal" zowel een opgeloste les als een bewust open eindpunt kan
 zijn, met dit artikel als voorbeeld naast de bestaande Hoomie/Sanquin-illustraties.
 
+## 2026-11-29 — [Gefeliciteerd. U betaalt minder.](https://customerfirst.nl/columns/2026/11/gefeliciteerd-u-betaalt-minder/)
+**Status:** nieuw
+**Bron:** CustomerFirst (column van Marc Dijk) · 18 november 2026
+**Kern:** Dijk wil iets voor zichzelf kopen en krijgt het ene voordeel na het andere aangeboden: € 200 korting, 20% voordeel, alleen deze week, de eerste zes maanden voor de helft. Hij begint zich zorgen te maken over de oorspronkelijke prijs: als een keuken van € 18.000 na drie minuten praten € 14.500 kost, wie heeft dan gisteren het volle bedrag betaald? Zijn punt: korting is soms vooral een bekentenis dat je niet duidelijk hebt kunnen maken waarom iets zijn prijs waard is.
+
 <!-- Nieuwe items worden hierboven toegevoegd door de weekly digest-taak -->

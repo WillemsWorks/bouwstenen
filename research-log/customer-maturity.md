@@ -43,3 +43,8 @@ Items met status `nieuw` zijn nog niet besproken met Paul.
 **Bron:** ManagementSite (Bert Overbeek) · 14 november 2026
 **Kern:** Uitsmijter. Winkel levert per ongeluk een duurdere wasmachine buiten de actie, erkent de fout, laat de klant de machine houden en geeft alsnog het beloofde cadeau. Tegenbeeld van de Microsoft-column van week 46.
 **Opmerking:** Paul (22 nov): mag blijven als uitsmijter.
+
+## 2026-11-29 — [Mind the gap! Barrières, versnellers en beïnvloeders op de klantreis van woningverduurzaming](https://www.tweedekamer.nl/downloads/document?id=2026D58019)
+**Status:** nieuw
+**Bron:** Muzus, voor het ministerie van BZK · rapport juli 2026, Kamerbijlage 16 november 2026
+**Kern:** Muzus combineerde deskresearch met 20 diepte-interviews (februari tot juni 2026), die geen landelijke percentages opleveren. De vervanging van de cv-ketel is een natuurlijk moment om te verduurzamen, maar installateurs werken vooral vraaggestuurd en bieden niet uit zichzelf een warmtepomp aan; volgens onderzoek van I&O Research uit 2022 krijgt de bewoner in 73% van de gevallen geen informatie over alternatieven en komt er opnieuw een cv-ketel. Als kansen noemt het rapport onder meer dat uitvoerders de ISDE-aanvraag namens de eigenaar doen, samen met offerte en planning, en een onafhankelijke offertecheck als publieke dienst.

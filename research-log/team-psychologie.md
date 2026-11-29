@@ -16,6 +16,11 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 
 ---
 
+## 2026-11-29 — [Gartner Survey Reveals 27% of Australian Employees Fear AI Will Make Their Skills Obsolete](https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-survey-reveals-27-percent-of-australian-employees-fear-ai-will-make-their-skills-obsolete)
+**Status:** nieuw
+**Bron:** Gartner (persbericht) · 17 november 2026
+**Kern:** Van 589 Australische werknemers (Gartner Global Talent Monitor, derde kwartaal 2026) vreest ruim 27% dat AI hun vaardigheden overbodig maakt; onder Gen Z is dat 46,2%. Van alle ondervraagden wordt 46% al geacht AI in het werk te gebruiken, en 90% van die groep zegt dat de organisatie daarvoor AI-tools biedt. Gartner adviseert te bepalen welk verlies van vaardigheden acceptabel is en welk riskant, en „productieve wrijving” in te bouwen: bewuste oefenmomenten voor kritieke vaardigheden, ook als AI de taak kan overnemen. Het gaat alleen om Australië.
+
 <!-- Nieuwe items worden hierboven toegevoegd door de weekly digest-taak -->
 
 ## 2026-10-04 — [Why Companies Should Support Crisis Volunteer Work](https://hbr.org/2026/10/why-companies-should-support-crisis-volunteer-work)

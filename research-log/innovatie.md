@@ -23,6 +23,11 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 
 ---
 
+## 2026-11-29 — [Een kwestie van verwachting: vraagverwachtingen en hun effect op afnamecongestie](https://www.sirm.nl/publicaties/verwachtingen-van-de-vraag-naar-elektriciteit-en-hun-effect-op-afnamecongestie)
+**Status:** nieuw
+**Bron:** SiRM · rapport 16 november 2026, gepubliceerd 20 november 2026
+**Kern:** SiRM analyseerde 278 congestiegebieden uit onderzoeken van Enexis, Liander, Stedin en TenneT, in opdracht van onder meer Techniek Nederland, Energie-Nederland, VNO-NCW en de Dutch Data Center Association. Na correctie voor groei die later of lager uitvalt, overschrijdt de vraag in ongeveer 40 tot 60% van de onderzochte regionale gebieden de beschikbare capaciteit niet meer; op de regionale netten zou dat naar schatting 0,9 tot 1,1 GW extra ruimte voor afname geven. De auteurs zeggen dat dit niet een-op-een landelijk is door te trekken en dat capaciteit schaars kan blijven. Netbeheer Nederland reageerde op 23 november dat dit modeluitkomsten zijn en geen ruimte die zonder toets per locatie te vergeven is.
+
 <!-- Nieuwe items worden hierboven toegevoegd door de weekly digest-taak -->
 
 ## 2026-10-04 — [AI Is Making Verification the Bottleneck for Companies](https://hbr.org/2026/10/ai-is-making-verification-the-bottleneck-for-companies)

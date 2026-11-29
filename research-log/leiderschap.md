@@ -30,6 +30,11 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 
 ---
 
+## 2026-11-29 — [U.S. employee engagement falls below 30% for first time in 15 years](https://www.journalofaccountancy.com/news/2026/nov/u-s-employee-engagement-falls-below-30-for-first-time-in-15-years/)
+**Status:** nieuw
+**Bron:** Journal of Accountancy (secundaire bron, over Gallup) · 6 november 2026
+**Kern:** In het derde kwartaal van 2026 was 29% van de Amerikaanse werknemers betrokken bij het werk, tegen 31% een kwartaal eerder en het laagste niveau sinds 2011; 18% was actief onthecht. Organisaties die veel AI-gebruik combineren met een duidelijke AI-strategie en actieve steun van de manager komen op 53% betrokkenheid; een vergelijkingscijfer noemt het artikel niet. Gallup wijst steun van de manager aan als de factor die het sterkst met betrokkenheid samenhangt, terwijl de betrokkenheid van managers zelf tussen 2022 en 2025 negen procentpunt daalde. Steekproef en meetmethode staan niet in het artikel.
+
 <!-- Nieuwe items worden hierboven toegevoegd door de weekly digest-taak -->
 
 ## 2026-10-04 — [The Mindsets Leaders Need as AI Accelerates the Pace of Business](https://hbr.org/2026/10/the-mindsets-leaders-need-as-ai-accelerates-the-pace-of-business)
