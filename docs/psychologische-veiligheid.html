@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex">
+  <meta charset="UTF-8">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PsychologischeVeiligheid — Bouwstenen Paul Willems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.cdnfonts.com/css/bdo-grotesk" rel="stylesheet">
+  <style>
+    :root {
+      --lime:        #C4FF48;
+      --lime-light:  #F6FFE4;
+      --purple-light:#D1D1FF;
+      --purple-dark: #3A2E59;
+      --white:       #FFFFFF;
+      --ink:         #1A1816;
+      --ink-mid:     #5A5560;
+      --border:      #E4E0EE;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'BDO Grotesk', sans-serif; font-weight: 300; background: var(--white); color: var(--ink); line-height: 1.75; font-size: 16px; }
+
+    .topnav { background: var(--purple-dark); border-bottom: 1px solid rgba(196,255,72,0.15); position: sticky; top: 0; z-index: 100; }
+    .topnav-inner { max-width: 860px; margin: 0 auto; padding: 0 48px; height: 56px; display: flex; align-items: center; justify-content: space-between; }
+    .topnav-logo img { display: block; }
+    .topnav-links { display: flex; gap: 4px; align-items: center; }
+    .topnav-link { font-family: 'Sora', sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.06em; color: rgba(255,255,255,0.55); text-decoration: none; padding: 6px 14px; border-radius: 4px; transition: color 0.12s, background 0.12s; }
+    .topnav-link:hover, .topnav-link.active { color: var(--lime); background: rgba(196,255,72,0.07); }
+    .topnav-dropdown { position: relative; }
+    .topnav-dropdown-toggle { font-family: 'Sora', sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.06em; color: rgba(255,255,255,0.55); text-decoration: none; padding: 6px 14px; border-radius: 4px; cursor: pointer; display: flex; align-items: center; gap: 5px; transition: color 0.12s, background 0.12s; user-select: none; }
+    .topnav-dropdown-toggle:hover, .topnav-dropdown-toggle.active { color: var(--lime); background: rgba(196,255,72,0.07); }
+    .topnav-dropdown-toggle svg { width: 10px; height: 10px; transition: transform 0.15s; }
+    .topnav-dropdown.open .topnav-dropdown-toggle svg { transform: rotate(180deg); }
+    .topnav-dropdown-menu { display: none; position: absolute; top: calc(100% + 8px); right: 0; background: var(--purple-dark); border: 1px solid rgba(196,255,72,0.2); border-radius: 6px; min-width: 180px; padding: 6px; box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
+    .topnav-dropdown.open .topnav-dropdown-menu { display: block; }
+    .topnav-dropdown-item { display: block; font-family: 'Sora', sans-serif; font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.65); text-decoration: none; padding: 8px 12px; border-radius: 4px; transition: color 0.12s, background 0.12s; }
+    .topnav-dropdown-item:hover, .topnav-dropdown-item.active { color: var(--lime); background: rgba(196,255,72,0.07); }
+    .topnav-dropdown-item-label { font-size: 10px; color: rgba(255,255,255,0.3); display: block; margin-top: 1px; }
+    @media (max-width: 640px) { .topnav-inner { padding: 0 20px; } }
+
+    .doc-header { background: var(--purple-dark); color: var(--white); padding: 56px 48px 48px; }
+    .doc-header-inner { max-width: 860px; margin: 0 auto; }
+    .doc-label { display: inline-block; background: var(--lime); color: var(--purple-dark); font-family: 'Sora', sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; padding: 4px 10px; border-radius: 2px; margin-bottom: 20px; }
+    .doc-title { font-family: 'Sora', sans-serif; font-weight: 600; font-size: 40px; line-height: 1.15; color: var(--white); margin-bottom: 12px; }
+    .doc-subtitle { font-size: 15px; font-weight: 300; color: var(--purple-light); max-width: 600px; margin-bottom: 32px; line-height: 1.65; }
+    .doc-meta { display: flex; gap: 28px; flex-wrap: wrap; font-size: 13px; color: rgba(255,255,255,0.5); border-top: 1px solid rgba(255,255,255,0.12); padding-top: 20px; }
+    .doc-meta strong { color: var(--purple-light); font-weight: 500; }
+    .doc-content { max-width: 860px; margin: 0 auto; padding: 0 48px 80px; }
+    .doc-content h1 { font-family: 'Sora', sans-serif; font-weight: 600; font-size: 28px; color: var(--purple-dark); margin: 56px 0 20px; padding-bottom: 14px; border-bottom: 3px solid var(--lime); }
+    .doc-content h2 { font-family: 'Sora', sans-serif; font-weight: 600; font-size: 20px; color: var(--purple-dark); margin: 44px 0 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .doc-content h3 { font-family: 'Sora', sans-serif; font-weight: 500; font-size: 16px; color: var(--purple-dark); margin: 28px 0 8px; }
+    .doc-content h4 { font-family: 'Sora', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-mid); margin: 24px 0 6px; }
+    .doc-content p { margin-bottom: 16px; color: var(--ink); }
+    .doc-content ul, .doc-content ol { margin: 0 0 18px 20px; }
+    .doc-content li { margin-bottom: 6px; color: var(--ink); }
+    .doc-content blockquote { border-left: 3px solid var(--lime); padding: 12px 20px; background: var(--lime-light); margin: 24px 0; font-style: italic; color: var(--ink-mid); font-size: 15px; }
+    .doc-content code { font-family: monospace; background: #F0ECF8; color: var(--purple-dark); padding: 2px 6px; border-radius: 3px; font-size: 13px; }
+    .doc-content pre { background: var(--purple-dark); color: var(--lime); padding: 20px 24px; border-radius: 6px; margin: 20px 0; overflow-x: auto; font-family: monospace; font-size: 13px; line-height: 1.6; }
+    .doc-content pre code { background: none; color: inherit; padding: 0; }
+    .doc-content table { width: 100%; border-collapse: collapse; margin: 20px 0 28px; font-size: 14px; }
+    .doc-content th { font-family: 'Sora', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-mid); background: #F7F5FC; padding: 10px 14px; text-align: left; border-bottom: 2px solid var(--border); }
+    .doc-content td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .doc-content tr:last-child td { border-bottom: none; }
+    .doc-content hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+    .doc-content strong { font-weight: 500; color: var(--ink); }
+    .doc-content em { font-style: italic; }
+    .doc-content a { color: var(--purple-dark); text-decoration: none; font-weight: 500; }
+    .doc-content a:hover { text-decoration: underline; }
+    footer { background: var(--purple-dark); color: rgba(255,255,255,0.4); text-align: center; padding: 28px 48px; font-family: 'Sora', sans-serif; font-size: 13px; }
+    footer a { color: var(--lime); text-decoration: none; }
+    @media (max-width: 640px) { .doc-header { padding: 40px 20px 32px; } .doc-content { padding: 0 20px 60px; } .doc-title { font-size: 28px; } }
+  
+    
+    @media (max-width: 640px) { .sab-box { font-size: 7px; padding: 6px 2px; } .sab-label { display: none; } }
+
+  
+    /* GOV Visualizations */
+    .gov-viz-block {
+      background: #1e1628;
+      border-radius: 10px;
+      padding: 24px;
+      margin: 28px 0 32px;
+      border: 1px solid rgba(196,255,72,0.1);
+    }
+    .gov-viz-label {
+      font-family: 'Sora', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #C4FF48;
+      margin-bottom: 16px;
+      opacity: 0.8;
+    }
+    .gov-viz-inner { width: 100%; }
+
+  
+    .viz { margin: 28px 0 32px; border: 1px solid var(--border); border-radius: 10px; background: var(--white); padding: 16px 16px 12px; }
+    .viz-scroll { overflow-x: auto; }
+    .viz svg { display: block; width: 100%; height: auto; min-width: 560px; }
+    .viz figcaption { font-size: 13px; color: var(--ink-mid); margin-top: 10px; line-height: 1.5; }
+    .doc-content > p:first-child { margin-top: 36px; }
+    .table-scroll { overflow-x: auto; margin: 20px 0 28px; }
+    .table-scroll table { margin: 0; min-width: 720px; }
+  </style>
+<link rel="stylesheet" href="/bouwstenen/assets/site-theme.css">
+</head>
+<body>
+
+  <nav class="topnav">
+    <div class="topnav-inner">
+      <a href="/" class="topnav-logo" aria-label="WillemsWorks, naar de website">
+        <svg viewBox="0 0 31.081 25" aria-hidden="true"><path fill="#3a2e59" d="M20.197 15.584c.397-.452 1.137-.06.98.519l-2.188 8.106c-.145.534.489.935.916.581l10.972-9.099a.6.6 0 0 0 .169-.628L26.129 1.74c-.191-.519-.942-.486-1.086.048l-2.437 9.025c-.118.437-.681.567-.981.226L12.079.195c-.347-.394-1-.151-1 .372v5.717c0 .452-.509.722-.888.47L.889.56C.452.269-.116.672.021 1.177L6.245 24.23c.137.505.831.572 1.063.103l2.689-5.436c.266-.539 1.082-.351 1.082.249v5.287c0 .523.653.766 1 .372z"/></svg>
+      willemsworks
+      </a>
+      <div class="topnav-links">
+        <a href="index.html" class="topnav-link active">Bouwstenen</a>
+        <a href="digest.html" class="topnav-link">Weekly Digest</a>
+      </div>
+    </div>
+  </nav>
+
+<div class="doc-header">
+  <div class="doc-header-inner">
+    <span class="doc-label">GOV-ALL — PsychologischeVeiligheid</span>
+    <h1 class="doc-title">PsychologischeVeiligheid</h1>
+    <p class="doc-subtitle">Hoe bouw je psychologische veiligheid op, in welke volgorde en hoe meet je het? Gebaseerd op Amy Edmondson, The Fearless Organization, verrijkt met een bouwladder en een toetsingskader.</p>
+    <div class="doc-meta">
+      <span><strong>Versie</strong> v1.0</span>
+      <span><strong>Bijgewerkt</strong> november 2026</span>
+      <span><strong>Gebruik</strong> teamdiagnose · leiderschap · borging van open communicatie · workshops</span>
+    </div>
+  </div>
+</div>
+
+<div class="doc-content">
+<p><strong>Terminologie.</strong> Visuals in het Engels met de originele termen (bruikbaar in internationale context). In de tekst staan Engelse kernbegrippen met een Nederlandse vertaling bij eerste gebruik, bijvoorbeeld <em>candor</em> (openhartigheid).</p>
+<hr />
+<h1>DEEL 1: BRONNEN EN VERSIE</h1>
+<p><strong>Hoofdbron.</strong> Amy C. Edmondson, <em>The Fearless Organization</em> (Wiley, 2018). Paul heeft het boek gelezen, het seminar niet.</p>
+<p><strong>Aanvullend (gecontroleerd via zoekopdracht, niet in het boek):</strong></p>
+<ul>
+<li>Edmondson, "Strategies for Learning from Failure", HBR, april 2011.</li>
+<li>Edmondson, "The Role of Psychological Safety", Leader to Leader, lente 2019 (leider-toolbox: directe bron voor de drie leidertaken).</li>
+<li>Edmondson in gesprek met Capgemini Research Institute, 16 december 2022 (motivatie, leiderseigenschappen).</li>
+<li>Vuori en Huy, "Distributed Attention and Shared Emotions in the Innovation Process: How Nokia Lost the Smartphone Battle" (2016).</li>
+<li>Google Project Aristotle (gelijke spreekbeurten, aandachtig luisteren).</li>
+<li>Johansen, VUCA Prime (visie, begrip, helderheid, wendbaarheid).</li>
+<li>Bestaande bouwstenen: Kramer (TeamPsychologie), Great Place to Work (Organisatie, deel 6), Gallup Q07/Q12 (Leiderschap, deel 7).</li>
+</ul>
+<p><strong>Inspiratie, geen bron.</strong> Umbrex-framework, de Buteau-infographic en twee visual recaps van Monique (Movaro) voor Denk Producties en Amsterdam Business Forum. Ideeën overnemen met bronvermelding kan; de afbeeldingen zelf alleen met toestemming.</p>
+<p><strong>Nog te verifiëren in het boek:</strong></p>
+<ul>
+<li>Zonenamen en assen van de 2×2 (standards, accountability of motivation).</li>
+<li>Het drietal aan het einde van het boek (curiosity, compassion, commitment) tegenover humility, curiosity, empathy.</li>
+<li>De zeven stellingen van de schaal en de drie informatieregels.</li>
+<li>Of het boek de Nokia-studie van Vuori en Huy gebruikt.</li>
+<li>De volgorde "my aircraft" / "your aircraft" in het Hudson-transcript.</li>
+<li>Gallup-cijfer (3 op 10, 2017) en eventueel het wereldwijde cijfer.</li>
+<li>Of Edmondson relevantie aan VUCA stellig koppelt ("vooral" of "alleen").</li>
+</ul>
+<hr />
+<h1>DEEL 2: SAMENVATTING VAN HET BOEK</h1>
+<p><em>(Op basis van Pauls dictaten en gecontroleerde bronnen.)</em></p>
+<p><strong>Wat het is.</strong> Psychologische veiligheid is het geloof dat je niet wordt gestraft of vernederd als je je uitspreekt met ideeën, vragen, zorgen of fouten. Het is niet hetzelfde als baanzekerheid, aardig zijn of moeilijke gesprekken vermijden. Het is een gevoelde toestemming voor <em>candor</em> (openhartigheid). Het is het middel en niet het doel.</p>
+<p><strong>Het onderzoek.</strong> Edmondson ontdekte in ziekenhuizen dat betere teams méér fouten rapporteerden, niet minder. Het verschil zat in het durven melden, niet in het aantal fouten. Project Aristotle van Google kwam later tot een vergelijkbare conclusie.</p>
+<p><strong>Waarom mensen zwijgen.</strong> Spreken kost direct iets (je ziet er onwetend, incompetent, opdringerig of negatief uit) en levert pas later iets op. Die asymmetrie speelde bij de ramp op Tenerife (1977). Een cultuur van stilte ontstaat als waarschuwingen niet worden gehoord. Edmondson gebruikt hier het beeld van Cassandra, de Trojaanse prinses.</p>
+<p><strong>Gevolgen van stilte.</strong> Volkswagen (de sjoemelsoftware), Wells Fargo en Nokia. Bij Nokia laat het onderzoek van Vuori en Huy zien hoe angst in twee lagen werkte: topmanagers vreesden concurrenten en aandeelhouders, middenmanagers vreesden hun bazen en elkaar. Daardoor filterden middenmanagers negatieve informatie, en kregen de topmanagers een te optimistisch beeld. <em>(Check of het boek deze studie gebruikt.)</em></p>
+<p><strong>Falen.</strong> Niet alle falen is gelijk: eenvoudig (vermijdbaar), complex en intelligent falen. Organisaties behandelen volgens haar 70 tot 90% van de fouten als verwijtbaar, terwijl managers zelf schatten dat maar 2 tot 5% echt verwijtbaar is (HBR 2011, schattingen van managers). Voorbeelden uit het boek: faalfeesten (Eli Lilly), bonussen voor het stoppen van projecten, falen om te falen en Kaizen.</p>
+<p><strong>Veiligheid én normen.</strong> Veiligheid zonder prestatienormen levert alleen comfort. Apathie ontstaat als zowel veiligheid als normen ontbreken. Normen zonder veiligheid leveren angst. Pas met beide ontstaat de leerzone. De laatste hoofdstukken benadrukken ook discipline.</p>
+<figure class="viz"><div class="viz-scroll"><svg viewBox="0 0 640 440" role="img" aria-labelledby="t3 d3" xmlns="http://www.w3.org/2000/svg" font-family="'BDO Grotesk', Arial, sans-serif">
+<title id="t3">Psychological safety and performance standards</title><desc id="d3">A two by two matrix. Vertical axis psychological safety, horizontal axis performance standards. High safety and high standards is the learning zone; high safety and low standards the comfort zone; low safety and low standards the apathy zone; low safety and high standards the anxiety zone.</desc>
+<rect x="90" y="24" width="255" height="160" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1.5"/>
+<text x="217.5" y="100.0" text-anchor="middle" font-size="17" font-weight="600" fill="#3A2E59">Comfort zone</text>
+<text x="217.5" y="122.0" text-anchor="middle" font-size="13" fill="#5A5560">High safety, low standards</text>
+<rect x="345" y="24" width="255" height="160" fill="#C4FF48" stroke="#3A2E59" stroke-width="1.5"/>
+<text x="472.5" y="100.0" text-anchor="middle" font-size="17" font-weight="600" fill="#3A2E59">Learning zone</text>
+<text x="472.5" y="122.0" text-anchor="middle" font-size="13" fill="#5A5560">High safety, high standards</text>
+<rect x="90" y="184" width="255" height="160" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1.5"/>
+<text x="217.5" y="260.0" text-anchor="middle" font-size="17" font-weight="600" fill="#3A2E59">Apathy zone</text>
+<text x="217.5" y="282.0" text-anchor="middle" font-size="13" fill="#5A5560">Low safety, low standards</text>
+<rect x="345" y="184" width="255" height="160" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1.5"/>
+<text x="472.5" y="260.0" text-anchor="middle" font-size="17" font-weight="600" fill="#3A2E59">Anxiety zone</text>
+<text x="472.5" y="282.0" text-anchor="middle" font-size="13" fill="#5A5560">Low safety, high standards</text>
+<text transform="translate(30 184) rotate(-90)" text-anchor="middle" font-size="14" font-weight="600" fill="#3A2E59">Psychological safety</text>
+<text x="82" y="38" text-anchor="end" font-size="12" fill="#5A5560">High</text>
+<text x="82" y="340" text-anchor="end" font-size="12" fill="#5A5560">Low</text>
+<text x="90" y="362" font-size="12" fill="#5A5560">Low</text>
+<text x="600" y="362" text-anchor="end" font-size="12" fill="#5A5560">High</text>
+<text x="345" y="384" text-anchor="middle" font-size="14" font-weight="600" fill="#3A2E59">Performance standards</text>
+<text x="345" y="410" text-anchor="middle" font-size="13" fill="#5A5560">Safety makes motivation visible, it does not replace it.</text>
+</svg></div><figcaption>Figuur 1. Veiligheid en prestatienormen: de matrix als diagnose.</figcaption></figure>
+<p><strong>Leiderschap.</strong> Drie taken, volgens Edmondson (2019): <em>setting the stage</em> (het werk kaderen: falen, onzekerheid en onderlinge afhankelijkheid maken stem noodzakelijk; het doel benadrukken), <em>inviting participation</em> (situationele nederigheid, vragen stellen en luisteren, structuren zoals forums voor input) en <em>responding productively</em> (waardering, falen destigmatiseren door vooruit te kijken, duidelijke overtredingen sanctioneren).</p>
+<p><strong>De vraag "is iedereen het ermee eens?"</strong> Leiders krijgen daarop meestal stilte of instemming, terwijl mensen anders denken. Dat sluit aan bij de wijsheid van de minderheid (Kramer, Deep Democracy): de leider heeft de verantwoordelijkheid dat die minderheid gehoord wordt.</p>
+<p><strong>De Hudson-landing.</strong> In de cockpit-opname hoor je de overdracht tussen de piloten: de een zegt "my aircraft", de ander bevestigt "your aircraft".</p>
+<hr />
+<h1>DEEL 3: DE KERN VAN HET FRAMEWORK</h1>
+<h2>3.1 Kernzin</h2>
+<p>Creëer gevoelde toestemming voor <em>candor</em> (openhartigheid), zodat teams leren, zich aanpassen en beter presteren.</p>
+<h2>3.2 Omgeving: VUCA(D)</h2>
+<figure class="viz"><div class="viz-scroll"><svg viewBox="0 0 680 560" role="img" aria-labelledby="t1 d1" xmlns="http://www.w3.org/2000/svg" font-family="'BDO Grotesk', Arial, sans-serif">
+<title id="t1">Building psychological safety</title><desc id="d1">A building: a foundation of humility, curiosity and empathy, six rungs of the ladder, and the outcomes candor, information, learning and performance, inside the VUCA environment under a band of high standards.</desc>
+<rect x="10" y="10" width="660" height="540" rx="12" fill="#FFFFFF" stroke="#3A2E59" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="28" y="34" font-size="13" font-weight="600" fill="#3A2E59">VUCA(D): Volatile · Uncertain · Complex · Ambiguous (· Disruptive)</text>
+<rect x="28" y="46" width="624" height="34" rx="5" fill="#C4FF48"/>
+<text x="340" y="68" text-anchor="middle" font-size="14" font-weight="600" fill="#3A2E59">High standards: what the environment asks</text>
+<rect x="28" y="92" width="144" height="44" rx="6" fill="#3A2E59"/>
+<text x="100" y="120" text-anchor="middle" font-size="15" font-weight="600" fill="#C4FF48">Candor</text>
+<rect x="188" y="92" width="144" height="44" rx="6" fill="#3A2E59"/>
+<text x="260" y="120" text-anchor="middle" font-size="15" font-weight="600" fill="#C4FF48">Information</text>
+<rect x="348" y="92" width="144" height="44" rx="6" fill="#3A2E59"/>
+<text x="420" y="120" text-anchor="middle" font-size="15" font-weight="600" fill="#C4FF48">Learning</text>
+<rect x="508" y="92" width="144" height="44" rx="6" fill="#3A2E59"/>
+<text x="580" y="120" text-anchor="middle" font-size="15" font-weight="600" fill="#C4FF48">Performance</text>
+<text x="340" y="160" text-anchor="middle" font-size="12" fill="#5A5560">Six rungs, each with a leader, team and systems part (build from the bottom up)</text>
+<rect x="28" y="172" width="624" height="44" rx="6" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1"/>
+<circle cx="54" cy="194" r="14" fill="#3A2E59"/>
+<text x="54" y="199" text-anchor="middle" font-size="14" font-weight="600" fill="#C4FF48">6</text>
+<text x="82" y="199" font-size="14" fill="#1A1816">Peer reflection (intervisie) is institutionalised</text>
+<rect x="28" y="222" width="624" height="44" rx="6" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1"/>
+<circle cx="54" cy="244" r="14" fill="#3A2E59"/>
+<text x="54" y="249" text-anchor="middle" font-size="14" font-weight="600" fill="#C4FF48">5</text>
+<text x="82" y="249" font-size="14" fill="#1A1816">Shared information is used; the contributor hears what became of it</text>
+<rect x="28" y="272" width="624" height="44" rx="6" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1"/>
+<circle cx="54" cy="294" r="14" fill="#3A2E59"/>
+<text x="54" y="299" text-anchor="middle" font-size="14" font-weight="600" fill="#C4FF48">4</text>
+<text x="82" y="299" font-size="14" fill="#1A1816">Information is open by default</text>
+<rect x="28" y="322" width="624" height="44" rx="6" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1"/>
+<circle cx="54" cy="344" r="14" fill="#3A2E59"/>
+<text x="54" y="349" text-anchor="middle" font-size="14" font-weight="600" fill="#C4FF48">3</text>
+<text x="82" y="349" font-size="14" fill="#1A1816">Fixed meeting items safeguard safety</text>
+<rect x="28" y="372" width="624" height="44" rx="6" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1"/>
+<circle cx="54" cy="394" r="14" fill="#3A2E59"/>
+<text x="54" y="399" text-anchor="middle" font-size="14" font-weight="600" fill="#C4FF48">2</text>
+<text x="82" y="399" font-size="14" fill="#1A1816">Errors are classified: blame vs. learning</text>
+<rect x="28" y="422" width="624" height="44" rx="6" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1"/>
+<circle cx="54" cy="444" r="14" fill="#3A2E59"/>
+<text x="54" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#C4FF48">1</text>
+<text x="82" y="449" font-size="14" fill="#1A1816">Values are applied; feedback on the work takes place</text>
+<rect x="28" y="476" width="624" height="48" rx="6" fill="#3A2E59"/>
+<text x="340" y="506" text-anchor="middle" font-size="15" font-weight="600" fill="#C4FF48">Foundation: Humility · Curiosity · Empathy</text>
+</svg></div><figcaption>Figuur 2. De bouw: fundament, zes treden en uitkomsten, binnen een VUCA-omgeving met hoge normen.</figcaption></figure>
+<p>Alles speelt zich af in een omgeving die vluchtig, onzeker, complex en ambigu is (en mogelijk disruptief). In een stabiele, voorspelbare omgeving is stilte minder duur. Hoe onzekerder en onderling afhankelijker het werk, hoe meer je op informatie van de rand vertrouwt. Angst werkte beter in een stabiele, industriële tijd. Johansens antwoorden (visie, begrip, helderheid, wendbaarheid) zijn leiderschapskwaliteiten en geen veiligheidsmechanismen.</p>
+<p>Eigen koppeling met de ladder (te toetsen): volatiliteit vraagt snelheid van het signaal (trede 3 en 4), onzekerheid vraagt experimenteren (trede 2), complexiteit vraagt dat informatie wordt gebruikt (trede 5) en ambiguïteit vraagt meerdere lezingen (trede 6).</p>
+<h2>3.3 Prestatienormen</h2>
+<p>De norm is wat de omgeving vraagt. Veiligheid vervangt motivatie niet: Edmondson zegt dat veiligheid hoge prestaties mogelijk maakt maar niet vanzelf motiveert (Capgemini, 2022). Zie de matrix.</p>
+<h2>3.4 Fundament: de leider</h2>
+<figure class="viz"><div class="viz-scroll"><svg viewBox="0 0 640 440" role="img" aria-labelledby="t4 d4" xmlns="http://www.w3.org/2000/svg" font-family="'BDO Grotesk', Arial, sans-serif">
+<title id="t4">The leader: humility, curiosity and empathy</title><desc id="d4">Three overlapping circles for humility, curiosity and empathy. Humility and curiosity overlap in acknowledging gaps, humility and empathy in wanting to understand, curiosity and empathy in the inclination to listen. The centre is psychological safety.</desc>
+<circle cx="250" cy="170" r="105" fill="#D1D1FF" fill-opacity="0.55" stroke="#3A2E59" stroke-width="1.5"/>
+<circle cx="390" cy="170" r="105" fill="#C4FF48" fill-opacity="0.55" stroke="#3A2E59" stroke-width="1.5"/>
+<circle cx="320" cy="288" r="105" fill="#B8E0D2" fill-opacity="0.55" stroke="#3A2E59" stroke-width="1.5"/>
+<text x="200" y="150" text-anchor="middle" font-size="17" font-weight="600" fill="#3A2E59">Humility</text>
+<text x="440" y="150" text-anchor="middle" font-size="17" font-weight="600" fill="#3A2E59">Curiosity</text>
+<text x="320" y="340" text-anchor="middle" font-size="17" font-weight="600" fill="#3A2E59">Empathy</text>
+<text x="320" y="214" text-anchor="middle" font-size="12" font-weight="600" fill="#3A2E59">Psychological</text>
+<text x="320" y="229" text-anchor="middle" font-size="12" font-weight="600" fill="#3A2E59">safety</text>
+<line x1="320" y1="122" x2="320" y2="48" stroke="#3A2E59" stroke-width="1"/><circle cx="320" cy="122" r="2.5" fill="#3A2E59"/>
+<text x="320" y="22" text-anchor="middle" font-size="13" fill="#1A1816">Acknowledges gaps</text>
+<text x="320" y="39" text-anchor="middle" font-size="12" fill="#5A5560">(humility + curiosity)</text>
+<line x1="268" y1="236" x2="170" y2="330" stroke="#3A2E59" stroke-width="1"/><circle cx="268" cy="236" r="2.5" fill="#3A2E59"/>
+<text x="164" y="330" text-anchor="end" font-size="13" fill="#1A1816">Desire to understand</text>
+<text x="164" y="347" text-anchor="end" font-size="12" fill="#5A5560">(humility + empathy)</text>
+<line x1="372" y1="236" x2="470" y2="330" stroke="#3A2E59" stroke-width="1"/><circle cx="372" cy="236" r="2.5" fill="#3A2E59"/>
+<text x="476" y="330" text-anchor="start" font-size="13" fill="#1A1816">Inclination to listen</text>
+<text x="476" y="347" text-anchor="start" font-size="12" fill="#5A5560">(curiosity + empathy)</text>
+<text x="320" y="418" text-anchor="middle" font-size="13" fill="#5A5560">Goal: candor. Reading of the overlaps from a visual recap, to be checked in the book.</text>
+</svg></div><figcaption>Figuur 3. De leider: humility, curiosity en empathy, met candor als doel.</figcaption></figure>
+<p>Humility, curiosity en empathy, met <em>candor</em> als doel. De overlap geeft concrete eigenschappen: erkennen van hiaten (humility en curiosity), willen begrijpen (humility en empathy) en neigen tot luisteren (curiosity en empathy). Dit volgt uit een visual recap en moet in het boek worden bevestigd. Edmondson noemt in 2022 dat leiders kwetsbaar, nieuwsgierig en empathisch moeten zijn.</p>
+<p><strong>Waarom de top ertoe doet.</strong> Wie lager zit, leest signalen van boven zwaarder, want het kost hem meer om het fout te lezen dan de leider kost om het niet te merken (dezelfde asymmetrie als bij Tenerife). Dat signaal hoeft geen woord te zijn: aandacht is ook een signaal. Een leidinggevende die tijdens andermans bijdrage op zijn laptop zit en alleen opkijkt als hij zelf aan het woord is, zegt zonder iets te zeggen wie ertoe doet. Een toets voor humility: ben ik er voor de organisatie, of is de organisatie er voor mij? Het is gedrag en geen karakter: dezelfde persoon kan buiten de vergadering vriendelijk en betrokken zijn. Daarom is de oplossing ook klein en concreet (een afspraak over aandacht in vergaderingen) en gaat de terugkoppeling onder vier ogen (kritiek op gedrag, trede 1). <em>Mogelijk cultureel versterkt:</em> Nederland scoort laag op machtsafstand (Hofstede) en is egalitair, dus zulk gedrag kan hier harder aankomen dan elders. Te toetsen; Edmondsons onderzoek komt vooral uit de VS.</p>
+<h2>3.5 De werking: een lus</h2>
+<figure class="viz"><div class="viz-scroll"><svg viewBox="0 0 640 430" role="img" aria-labelledby="t2 d2" xmlns="http://www.w3.org/2000/svg" font-family="'BDO Grotesk', Arial, sans-serif">
+<title id="t2">The loop of psychological safety</title><desc id="d2">Psychological safety leads to information flowing, to learning and better decisions, to performance, to trust, and back to safety. Candor is at the centre.</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3A2E59"/></marker></defs>
+<path d="M397,62 Q525,52 539,132" fill="none" stroke="#3A2E59" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M539,184 Q548,258 500,286" fill="none" stroke="#3A2E59" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M380,312 L262,312" fill="none" stroke="#3A2E59" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M150,288 Q96,258 101,184" fill="none" stroke="#3A2E59" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M101,132 Q112,58 243,62" fill="none" stroke="#3A2E59" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="245" y="38" width="150" height="48" rx="8" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1.5"/>
+<text x="320" y="59" text-anchor="middle" font-size="14" font-weight="600" fill="#3A2E59">Psychological</text>
+<text x="320" y="77" text-anchor="middle" font-size="14" font-weight="600" fill="#3A2E59">safety</text>
+<rect x="464" y="134" width="150" height="48" rx="8" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1.5"/>
+<text x="539" y="163" text-anchor="middle" font-size="14" font-weight="600" fill="#3A2E59">Information flows</text>
+<rect x="380" y="288" width="150" height="48" rx="8" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1.5"/>
+<text x="455" y="309" text-anchor="middle" font-size="14" font-weight="600" fill="#3A2E59">Learning and</text>
+<text x="455" y="327" text-anchor="middle" font-size="14" font-weight="600" fill="#3A2E59">better decisions</text>
+<rect x="110" y="288" width="150" height="48" rx="8" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1.5"/>
+<text x="185" y="317" text-anchor="middle" font-size="14" font-weight="600" fill="#3A2E59">Performance</text>
+<rect x="26" y="134" width="150" height="48" rx="8" fill="#F7F5FC" stroke="#3A2E59" stroke-width="1.5"/>
+<text x="101" y="163" text-anchor="middle" font-size="14" font-weight="600" fill="#3A2E59">Trust</text>
+<circle cx="320" cy="205" r="46" fill="#C4FF48" stroke="#3A2E59" stroke-width="1.5"/>
+<text x="320" y="211" text-anchor="middle" font-size="16" font-weight="600" fill="#3A2E59">Candor</text>
+<text x="320" y="396" text-anchor="middle" font-size="13" fill="#5A5560">One punishment can break the loop. Without high standards the loop runs empty.</text>
+</svg></div><figcaption>Figuur 4. De lus: veiligheid maakt informatie mogelijk, die leidt tot leren, prestatie en vertrouwen.</figcaption></figure>
+<p>Veiligheid maakt dat mensen spreken en fouten melden. Daardoor stroomt informatie, wat tot leren en betere beslissingen leidt. Dat geeft prestatie, wat vertrouwen opbouwt en de veiligheid versterkt. Eén straf kan de lus breken. Zonder hoge normen draait de lus leeg (comfort).</p>
+<h2>3.6 Ontwerpprincipe: elke definitie krijgt een classificatie</h2>
+<p>Niet alles is gelijk. Je blijft per geval vragen in welke klasse iets valt. Dat geldt voor fouten, documenten en feedback (zie de treden).</p>
+<h2>3.7 De ladder: hoe bouw je het op?</h2>
+<p>Het boek beschrijft vooral wat er moet zijn en wat er gebeurt als het ontbreekt. Het hoe is nauwelijks beschreven. De ladder vult dat in. De volgorde is een voorstel op basis van afhankelijkheid.</p>
+<p>Waarom een ladder met meerdere lagen? Zwijgen is overdetermined: er zijn meerdere redenen tegelijk, dus één ingreep volstaat niet. Veiligheid is ook institutie en niet alleen gedrag. "De deur staat altijd open" maakt het niet veilig; structuren die stem uitlokken wel. Elke trede heeft een rol voor de leider, het team en de systemen. Meet per team: veiligheid verschilt per team binnen één organisatie (visual recap; check in het boek).</p>
+<p><strong>Overzicht van de ladder.</strong> Onder de tabel volgt per trede de uitleg, met het risico dat de trede aanpakt en de valkuil.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Trede (eindtoestand)</th>
+<th>Leider</th>
+<th>Team</th>
+<th>Systemen</th>
+<th>Meetvraag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1.</strong> Waarden liggen vast en worden toegepast; feedback op het werk vindt plaats</td>
+<td>Vraagt kritiek op zichzelf</td>
+<td>Werk open, gedrag onder vier ogen</td>
+<td>Waarden als gedragsregels</td>
+<td>Wanneer kreeg je voor het laatst openlijk kritiek op je werk?</td>
+</tr>
+<tr>
+<td><strong>2.</strong> Fouten zijn ingedeeld; we weten welke verwijtbaar zijn en welke we laten leren</td>
+<td>Reageert zonder schuldvraag</td>
+<td>Houdt de lijst samen bij</td>
+<td>Classificatie, just-culture-beleid</td>
+<td>Hoe groot is de kloof tussen wat we verwijtbaar noemen en wat we zo behandelen?</td>
+</tr>
+<tr>
+<td><strong>3.</strong> Vaste items borgen veiligheid in elke vergadering</td>
+<td>Gaat eerst, deelt eigen twijfel</td>
+<td>Gelijke spreekbeurten</td>
+<td>Agenda-standaard, huddle</td>
+<td>Staat het rondje er altijd, doet de leider mee, en waar worden de echte gesprekken gevoerd?</td>
+</tr>
+<tr>
+<td><strong>4.</strong> Informatie is standaard open</td>
+<td>Maakt besluiten zichtbaar</td>
+<td>Legt vindbaar vast</td>
+<td>Documentclassificatie, rapportagestandaard</td>
+<td>Kan een nieuwe collega de laatste vijf besluiten in tien minuten vinden?</td>
+</tr>
+<tr>
+<td><strong>5.</strong> Gedeelde informatie wordt gebruikt; de eigenaar bevestigt de ontvangst en de inbrenger hoort wat ermee gebeurd is</td>
+<td>Bevestigt de overdracht en reageert op elke bijdrage</td>
+<td>De eigenaar bevestigt</td>
+<td>Besluitenregister, escalatiepad</td>
+<td>Bij welk deel van de besluiten bevestigt de eigenaar de ontvangst, en bij welk deel van de bijdragen hoort de inbrenger wat ermee gebeurd is?</td>
+</tr>
+<tr>
+<td><strong>6.</strong> Peer-reflectie (intervisie) is geïnstitutionaliseerd en wordt door een facilitator bewaakt</td>
+<td>Neemt deel zonder te sturen</td>
+<td>Vaste kring</td>
+<td>Facilitator</td>
+<td>Is er een kring waar ik een twijfel kwijt kan zonder advies?</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Trede 1. Values are laid down and applied; feedback on the work takes place</h3>
+<p><em>(Waarden liggen vast en worden toegepast, feedback op het werk vindt plaats.)</em>
+Waarden zonder consistent gedrag van de leider doen niets (zie <a href="organisatie.html">Organisatie</a>, deel 4). Feedback op het werk is open en normaal. Feedback op gedrag gaat onder vier ogen ("praise in public, punish in private", herkomst onbekend; formuleer het als kritiek en bijsturen). De leider vraagt zelf om kritiek op zichzelf. Dat pakt het risico aan dat mensen niet willen overkomen als negatief.
+Feedbackclassificatie: positief is altijd open; kritisch op het werk is open als je het constructief brengt; kritisch op gedrag gaat onder vier ogen; overschrijding van een harde norm gaat via de formele route.</p>
+<ul>
+<li><em>Leider:</em> vraagt kritiek op zichzelf. <em>Team:</em> werk open, gedrag onder vier ogen. <em>Systemen:</em> waarden als gedragsregels.</li>
+<li><em>Meetvraag:</em> wanneer kreeg je voor het laatst openlijk kritiek op je werk?</li>
+<li><em>Valkuil:</em> een waardenmuur zonder gedrag, of waarden die de top zelf niet toepast.</li>
+</ul>
+<h3>Trede 2. Errors are classified; we know which are blameworthy and which we let teach us</h3>
+<p><em>(Fouten zijn ingedeeld; we weten welke verwijtbaar zijn en welke we laten leren.)</em>
+Dit pakt het risico aan dat mensen geen fouten durven toegeven. Je schrijft per team op welke fouten gemaakt mogen worden om te leren en welke niet.</p>
+<ul>
+<li>Groen: experiment. Moet gemaakt worden; klein, geïnformeerd en leerzaam.</li>
+<li>Rood: mag niet gemaakt worden. Bekend, gevaarlijk of al eens gemaakt. De lijst wordt na incidenten bijgewerkt.</li>
+<li>Oranje: vier vragen. Is het risico bekend? Is de schade klein en omkeerbaar? Is de afweging vooraf gedeeld? Delen we wat we leerden? Bekend én onomkeerbaar is rood. Nieuw, klein en gedeeld is groen. De rest behandel je als complexe fout: geen schuldvraag, wel de lijst aanscherpen.</li>
+<li>Edmondson noemt ook het sanctioneren van duidelijke overtredingen (2019). Zo blijft discipline onderdeel van veiligheid.</li>
+<li><em>Leider:</em> reageert zonder schuldvraag. <em>Team:</em> houdt de lijst samen bij. <em>Systemen:</em> classificatie, just-culture-beleid.</li>
+<li><em>Meetvraag:</em> hoe groot is de kloof tussen wat we verwijtbaar noemen en wat we zo behandelen? (Edmondson: 2 tot 5% tegenover 70 tot 90%.)</li>
+<li><em>Valkuil:</em> de rode lijst wordt een schuldlijst; oranje wordt ontweken.</li>
+</ul>
+<h3>Trede 3. Fixed meeting items safeguard safety in every meeting</h3>
+<p><em>(Vaste items borgen veiligheid in elke vergadering.)</em>
+Elke vergadering begint met een rondje, en de leider gaat eerst en deelt een eigen twijfel of fout. Sjabloon: de veiligheidsronde zoals veel maakbedrijven met gevaarlijke installaties die kennen (noem een onveilige situatie en wat je ervan leerde). De petrochemie werkte hier lang mee voordat het elders gangbaar werd. Je maakt er een fouten-rondje van: wat ging er mis en wat leerde je? Google Project Aristotle noemt gelijke spreekbeurten en aandachtig luisteren. Dit pakt de risico's "onwetend" (vragen) en "opdringerig" (ideeën) aan.
+Vervang "is iedereen het ermee eens?" door "wie ziet het anders?". Geen tegenspraak is geen akkoord. Dit sluit aan bij Kramers wijsheid van de minderheid: de leider zorgt dat die gehoord wordt (voorstel).
+Als de waarheid in de gang wordt verteld en niet aan wie erop kan handelen, ontbreekt candor.
+De huddle uit Scaling Up (bouwsteen nog te ontwikkelen) is een mogelijke drager.</p>
+<ul>
+<li><em>Leider:</em> gaat eerst, deelt eigen twijfel. <em>Team:</em> gelijke spreekbeurten. <em>Systemen:</em> agenda-standaard, huddle.</li>
+<li><em>Meetvraag:</em> staat het rondje er altijd, doet de leider mee, en waar worden de echte gesprekken gevoerd?</li>
+<li><em>Valkuil:</em> een ritueel zonder gevolg, of alleen kleine fouten delen.</li>
+</ul>
+<h3>Trede 4. Information is open by default</h3>
+<p><em>(Informatie is standaard open.)</em>
+De leider maakt eigen besluiten en bevindingen zichtbaar, met de reden erbij. Dit geeft snelheid aan het signaal (volatiliteit).
+Documentclassificatie: open (standaard), beperkt (betrokkenen of rol), vertrouwelijk (persoonlijk, juridisch, klantgevoelig). De uitzonderingen zelf zijn zichtbaar. Wat leg je vast: besluiten met reden en eigenaar, analyses en leerpunten uit fouten. Ook voortgangsrapportage en communicatie bij escalaties volgen een vaste standaard.
+Een open kanaal (bijvoorbeeld een teamgroep in plaats van e-mail) dwingt de afzender om na te denken over toon en inhoud, en maakt selectief informeren en kwaadspreken lastiger. Wie informatie mist die anderen wel hebben, voelt ook minder dat zijn rol ertoe doet (Gallup Q07: het gevoel dat je mening telt). Open betekent niet dat alles open is: feedback op gedrag blijft onder vier ogen (trede 1).</p>
+<ul>
+<li><em>Leider:</em> maakt besluiten zichtbaar. <em>Team:</em> legt vindbaar vast. <em>Systemen:</em> documentclassificatie, rapportagestandaard.</li>
+<li><em>Meetvraag:</em> kan een nieuwe collega de laatste vijf besluiten in tien minuten vinden?</li>
+<li><em>Valkuil:</em> "ik heb het gedeeld, dus het is gecommuniceerd".</li>
+</ul>
+<h3>Trede 5. Shared information is used; receipt is confirmed by the owner and the contributor hears what became of it</h3>
+<p><em>(Gedeelde informatie wordt gebruikt; de eigenaar bevestigt de ontvangst en de inbrenger hoort wat ermee gebeurd is.)</em>
+Delen is niet hetzelfde als gebruiken of begrijpen. Ontvangen is een signaal. Begrepen is besproken en besloten. Zender en ontvanger zijn samen verantwoordelijk: de zender is medeverantwoordelijk voor de ontvangst. Alleen per e-mail informeren, zonder check, betekent dat bij een groeiende groep maar een deel de juiste informatie heeft. Wie later vragen stelt, hoort al gauw dat het al gecommuniceerd is.
+De overdracht is tweezijdig, zoals op de Hudson: de overnemer zegt "my aircraft" en de loslater bevestigt "your aircraft". In een team telt een duimpje alleen van de benoemde eigenaar. Dit past bij complexiteit: niemand overziet het geheel, dus informatie moet worden gebruikt.
+De terugweg hoort er ook bij. Wie om zijn mening wordt gevraagd maar niets terughoort, weet niet of die is aangenomen of beleefd afgewezen, en hoort niet hoe het beter kan. Regel: elke bijdrage krijgt één van drie reacties: gebruikt, deels gebruikt, of niet gebruikt met reden. Bij "niet gebruikt" benoem je eerst de waarde van de bijdrage en daarna waarom het niet is gekozen, zodat het de bijdrage afwijst en niet de persoon.</p>
+<ul>
+<li><em>Leider:</em> bevestigt de overdracht en reageert op elke bijdrage. <em>Team:</em> de eigenaar bevestigt. <em>Systemen:</em> besluitenregister, escalatiepad.</li>
+<li><em>Meetvraag:</em> bij welk deel van de besluiten bevestigt de benoemde eigenaar de ontvangst, en bij welk deel van de bijdragen hoort de inbrenger wat ermee gebeurd is?</li>
+<li><em>Valkuil:</em> duimpjes van iedereen behalve de eigenaar; vragen om input en dan zwijgen.</li>
+</ul>
+<h3>Trede 6. Peer reflection is institutionalised and guarded by a facilitator</h3>
+<p><em>(Peer-reflectie (intervisie) is geïnstitutionaliseerd en wordt door een facilitator bewaakt.)</em>
+Een vaste, beschermde kring waarin je twijfels deelt. De facilitator bewaakt het proces: grijpt in bij advies geven en vraagt door als iemand stopt. Dit helpt bij ambiguïteit: je hoort meerdere lezingen. Varianten: intervisie, action learning.</p>
+<ul>
+<li><em>Leider:</em> neemt deel zonder te sturen. <em>Team:</em> vaste kring. <em>Systemen:</em> facilitator.</li>
+<li><em>Meetvraag:</em> is er een kring waar ik een twijfel kwijt kan zonder advies?</li>
+<li><em>Valkuil:</em> het wordt intervisie vol adviezen, of er is geen facilitator.</li>
+</ul>
+<p><strong>Meten.</strong> Per trede en per veld: nog niet, af en toe, vast ingericht. Dat geeft een profiel en geen score. De ladder meet de borging (inputs). De uitkomst meet je apart met de zeven vragen van Edmondson, het Great Place to Work-vertrouwensmodel en Gallup Q07.</p>
+<h2>3.8 Matrix</h2>
+<p>Zie de figuur in deel 2. Verticaal veiligheid, horizontaal prestatienormen. Leerzone (hoog/hoog), comfortzone (veiligheid hoog, normen laag), apathiezone (laag/laag), angstzone (veiligheid laag, normen hoog). De matrix is diagnose: hij laat zien waar de lus breekt. Er is ook een variant met motivatie op de horizontale as (Capgemini, 2022). Welke het boek gebruikt: nog te verifiëren.</p>
+<hr />
+<h1>DEEL 4: VERRIJKING EN NIEUWE INZICHTEN</h1>
+<p>Wat dit toevoegt aan het boek:</p>
+<ol>
+<li><strong>Het hoe.</strong> Een opbouwvolgorde en meetbaarheid, terwijl het boek vooral beschrijft wat er moet zijn en wat de gevolgen zijn bij afwezigheid.</li>
+<li><strong>Institutionalisering naast gedrag.</strong> Regels en kaders, niet alleen leidersgedrag.</li>
+<li><strong>Classificatie als ontwerpprincipe.</strong> Voor fouten, documenten en feedback.</li>
+<li><strong>VUCA als toetsingskader</strong>, gekoppeld aan prestatienormen.</li>
+</ol>
+<p>De overige inzichten staan per trede in 3.7. Nog los:</p>
+<ul>
+<li><strong>AI.</strong> Vraag bij AI-gebruik of mensen zich vrij voelen om te zeggen dat ze het niet (willen) gebruiken. Research-log: HBR, Edmondson en Seth, 17 september 2026.</li>
+<li><strong>Nog niet in de ladder:</strong> inclusie en diversiteit, en bereidheid om te helpen (twee van de vier overtuigingen uit een visual recap).</li>
+<li><strong>Scaling Up</strong> (nog te ontwikkelen) is de praktijk waarin veiligheid in de werkwijze wordt geborgd: vergaderritme en de digitale uitwerking van open informatie.</li>
+</ul>
+<hr />
+<h1>DEEL 5: PAUL'S PRAKTIJK (HOW)</h1>
+<p><em>Eigen ervaring, zonder klantgegevens of namen. Voorbeelden uit een recente opdracht zijn bewust algemeen gehouden.</em></p>
+<p><strong>Een kring bouwen: structuur eerst (drie jaar in een praatgroep met trustcirkels).</strong></p>
+<ul>
+<li>Structuur kwam eerst, vertrouwen volgde. De structuur bestond uit een vaste agenda met tijdsblokken, spelregels (bijvoorbeeld geen advies), vertrouwelijkheid, een vaste facilitator, en huiswerk om je voor te bereiden en persoonlijke doelen voor de samenkomst helder te krijgen.</li>
+<li>Hiërarchie: de leider is zeker deelnemer. Een externe facilitator helpt om de leider erop te wijzen als zijn gedrag tot problemen leidt.</li>
+<li>Open vraag: hoe institutionaliseer je dit in een organisatie.</li>
+</ul>
+<p><strong>Veiligheidsronde (maakbedrijven met gevaarlijke installaties).</strong> Elke vergadering begint met een rondje over veiligheid. Het is in die sector breed gangbaar, de petrochemie was er eerder mee dan bijvoorbeeld de staalindustrie. Sjabloon voor een fouten-rondje.</p>
+<p><strong>Wat breekt, in een recente opdracht.</strong></p>
+<ul>
+<li>Voorbeeldgedrag van de top ontbreekt: de waarden worden niet gebezigd door de bovenste laag.</li>
+<li>Zenden zonder check: er wordt via e-mail geïnformeerd. Groeit de groep, dan heeft maar een deel de juiste informatie. Dat maakt het moeilijk om alle feiten bij elkaar te hebben en om vragen te stellen, omdat al gauw de suggestie ontstaat dat het gecommuniceerd is en jij het toevallig niet wist. Het raakt ook het gevoel dat je ertoe doet.</li>
+<li>Het gevoel er niet toe te doen heeft vier vormen: je hoort het via via, je wordt niet gevraagd, je input verdwijnt, of je wordt wel gevraagd maar er komt geen reactie. De vierde is de scherpste: je weet niet of je mening is aangenomen of beleefd afgewezen, en je hoort niet hoe het beter kan.</li>
+<li>Besluiten worden niet vastgelegd of zijn niet opvraagbaar. Er is geen standaard voor voortgangsrapportage of voor communicatie bij escalaties.</li>
+</ul>
+<p><strong>Wat ik eraan doe.</strong></p>
+<ul>
+<li>Standaardrapportages en herhaling, zodat mensen aan het patroon wennen.</li>
+<li>Informatie delen via Teams in open teamgroepen in plaats van per e-mail. Wie informatie deelt, denkt dan na over toon en inhoud en schrijft het zo dat het voor iedereen acceptabel is.</li>
+<li>Selectief informeren maakt het mogelijk om kwaad te spreken over anderen of te suggereren dat iemand zijn werk niet goed doet. Een open kanaal dwingt impliciet tot een genuanceerdere boodschap.</li>
+</ul>
+<p><strong>Terugkoppeling op bijdragen.</strong> Elke bijdrage krijgt één van drie reacties: gebruikt, deels gebruikt, of niet gebruikt met reden. Bij "niet gebruikt" eerst de waarde noemen, dan de reden.</p>
+<p><strong>Bevestiging in de praktijk.</strong> Bespreken in een vergadering en gezamenlijk besluiten, of een signaal van ontvangst (in Teams een duimpje van degene die ermee aan de slag moet).</p>
+<p><em>Backlog voor volgende versie: voorbeelden van het fouten-rondje en hoe je als leider om kritiek vraagt · stroomdiagram voor feedback tekenen · inclusie en bereidheid om te helpen in de ladder (beslissen) · boek-checks uit deel 1.</em></p>
+<hr />
+<h1>DEEL 6: VERWANTE BOUWSTENEN</h1>
+<ul>
+<li><a href="organisatie.html">Organisatie</a> (deel 4: handelingskader; deel 6: Great Place to Work)</li>
+<li><a href="team-psychologie.html">TeamPsychologie</a> (Kramer)</li>
+<li><a href="verkennen-verankeren.html">VerkennenVerankeren</a> (falentypologie, Kaizen)</li>
+<li><a href="lean-startup.html">LeanStartup</a> (pivot of aanpassing, "veel, vaak, veilig")</li>
+<li><a href="leading-change.html">LeadingChange</a></li>
+<li><a href="leiderschap.html">Leiderschap</a> (Gallup Q12)</li>
+<li><a href="faciliteren.html">Faciliteren</a> (facilitator van de kring)</li>
+<li><a href="strategie.html">Strategie</a></li>
+<li>Scaling Up (nog te ontwikkelen)</li>
+<li>CustomerMaturity (v1.3, on hold: ladder als checklist)</li>
+<li>Principes (mogelijk later thuis voor VUCA)</li>
+</ul>
+</div>
+
+<div class="doc-follow">
+<h2>Auteurs om te volgen</h2>
+<p>De auteurs achter deze bouwsteen publiceren nog steeds. Hier volg ik hun nieuwe werk.</p>
+<ul>
+  <li><a href="https://amycedmondson.com" target="_blank" rel="noopener">Amy Edmondson</a></li>
+  <li><a href="https://jitskekramer.substack.com" target="_blank" rel="noopener">Jitske Kramer</a></li>
+</ul>
+</div>
+
+<footer>
+  © Paul Willems — WillemsWorks &nbsp;·&nbsp; <a href="https://willemsworks.nl">willemsworks.nl</a>
+</footer>
+
+</body>
+</html>
