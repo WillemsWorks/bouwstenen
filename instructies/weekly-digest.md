@@ -226,7 +226,7 @@ De research-log-updates uit Stap 4 gaan wél direct door: dat zijn interne werkb
 
 Wanneer Paul in een chat opdracht geeft om de digest te plaatsen (eventueel met correcties: items schrappen of aanpassen):
 1. Verwerk zijn correcties in het concept.
-2. Publiceer als `docs/digest-[YYYY-MM-DD].html`, mét de noindex-tag en de link naar `/bouwstenen/assets/site-theme.css` (neem `<head>` en topnav over van een bestaande digest-pagina; alle bouwstenen-pagina's zijn openbaar maar niet vindbaar in Google, besluit 13 november 2026).
+2. Publiceer als `docs/digest-[YYYY-MM-DD].html`, mét de noindex-tag, de link naar `/bouwstenen/assets/site-theme.css` en het meetscript `<script src="/assets/analytics.js" defer></script>` (neem `<head>` en topnav over van een bestaande digest-pagina; alle bouwstenen-pagina's zijn openbaar maar niet vindbaar in Google, besluit 13 november 2026).
 3. Voeg de kaart toe aan `docs/digest.html` (nieuwste eerst).
 4. Verwijder `docs/concepten/digest-[YYYY-MM-DD].html`.
 5. Geschrapte items: zet in het research-log de status op `afgewezen`.

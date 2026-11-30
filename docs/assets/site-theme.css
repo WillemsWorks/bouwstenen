@@ -5,20 +5,20 @@
    Wordt NA het eigen <style>-blok van elke pagina geladen. */
 
 @font-face { font-family: "PP Formula Extended"; font-weight: 700; font-display: swap;
-  src: url("https://framerusercontent.com/assets/uFYJ6xGabtuR4WQfkAKmcChREs.woff2") format("woff2"); }
+  src: url("/assets/fonts/pp-formula-extended-700.woff2") format("woff2"); }
 @font-face { font-family: "PP Formula Semi Extended"; font-weight: 700; font-display: swap;
-  src: url("https://framerusercontent.com/assets/FD70etBNjyfxhua4t0sCTMab4.woff2") format("woff2"); }
+  src: url("/assets/fonts/pp-formula-semi-extended-700.woff2") format("woff2"); }
 @font-face { font-family: "PP Formula"; font-weight: 400; font-display: swap;
-  src: url("https://framerusercontent.com/assets/YrR4iWxwnzxas6ITI8VD0iUfc.woff2") format("woff2"); }
+  src: url("/assets/fonts/pp-formula-400.woff2") format("woff2"); }
 /* "Sora" (oude kopletter) wordt PP Formula Extended, zodat alle bestaande koppen meegaan */
 @font-face { font-family: "Sora"; font-weight: 300 800; font-display: swap;
-  src: url("https://framerusercontent.com/assets/uFYJ6xGabtuR4WQfkAKmcChREs.woff2") format("woff2"); }
+  src: url("/assets/fonts/pp-formula-extended-700.woff2") format("woff2"); }
 @font-face { font-family: "BDO Grotesk"; font-weight: 300 400; font-display: swap;
-  src: url("https://framerusercontent.com/assets/ikUELtnonKBBjOPq4DSnfaWqBM.woff2") format("woff2"); }
+  src: url("/assets/fonts/bdo-grotesk-400.woff2") format("woff2"); }
 @font-face { font-family: "BDO Grotesk"; font-weight: 500; font-display: swap;
-  src: url("https://framerusercontent.com/assets/iUOVWtLYI8neEiEG4yVlDTlfo.woff2") format("woff2"); }
+  src: url("/assets/fonts/bdo-grotesk-500.woff2") format("woff2"); }
 @font-face { font-family: "BDO Grotesk"; font-weight: 600; font-display: swap;
-  src: url("https://framerusercontent.com/assets/DqD45dbZMdbPCfwSidVYGkEoWhw.woff2") format("woff2"); }
+  src: url("/assets/fonts/bdo-grotesk-600.woff2") format("woff2"); }
 
 :root { --ink: #3a2e59; --ink-mid: #78718b; --site-w: min(1648px, calc(100% - 32px)); }
 body { font-weight: 400; -webkit-font-smoothing: antialiased; }
