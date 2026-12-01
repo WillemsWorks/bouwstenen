@@ -442,6 +442,10 @@ Na afronding van een Substack-artikel wordt de schrijfsessie geëvalueerd op nie
 
 **Concrete, geverifieerde specificiteit boven vage claims.** Exacte tijdvakken (bijv. "tussen 9:00 en 9:30"), vergelijkende cijfers, fysieke details, en reële namen van personen/bedrijven worden altijd gecheckt vóór publicatie - transcriptiefouten in namen (bijv. verkeerd gespelde CTO-namen) worden actief opgespoord, niet alleen gecorrigeerd wanneer ze toevallig opvallen.
 
+### 30 november 2026 — "Waar is de vluchtstrook als Patrick geen dienst heeft?"
+
+**Maak de inzet scherp direct na de wending.** Zodra het probleem op tafel ligt, volgt een korte zin die laat voelen wat er op het spel staat ("Niet echt waar je voor komt bij een organisatie die levens redt."). Wending en zin krijgen samen een eigen alinea. Dit is een aanvulling op "Isoleer de kernzin", die over de samenvattende zin gaat.
+
 ---
 
 *Dit document is specifiek ontwikkeld voor Substack artikelen en complementeert de algemene business communicatie richtlijnen uit COMM-ALL-ToneOfVoice.*
