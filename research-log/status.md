@@ -2,8 +2,8 @@
 
 # Research Log — Status maandelijkse catch-up
 
-laatste_catchup: 2026-11-04
-volgende_catchup: 2026-12-07
+laatste_catchup: 2026-12-06
+volgende_catchup: 2027-01-04
 
 *Ritme: maandelijks, eerste maandag van de maand. Tot november 2026 was dit een kwartaalgesprek; begin november 2026 omgezet naar een maandelijkse catch-up met dagboek (chat "Klantreis installatie en cultuur").*
 
