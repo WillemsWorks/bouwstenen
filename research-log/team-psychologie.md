@@ -39,3 +39,13 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Bron:** Gallup (Andy Kemp) · 16 november 2026
 **Kern:** Gallup Panel, n=21.648 werkende Amerikanen, augustus 2026. 32% gebruikt AI frequent; 88% van hen zegt dat hun tijdsbesteding veranderde (minder informatie zoeken 52%, schrijven 47%). Samenwerken met collega's en klanten blijft grotendeels gelijk. 36% van frequente gebruikers ervaart hogere outputverwachtingen, 33% voelt druk om AI te gebruiken.
 **Opmerking:** Paul (22 nov): interessant in combinatie met de Maturity Scan van Techniek Nederland (zie verkennen-verankeren.md); mogelijke post.
+
+## 2026-12-06 — [Vier soorten conflicten in teams en hoe je ermee omgaat](https://www.managementsite.nl/jonge-bazen/vier-soorten-conflicten-in-teams-en-hoe-je-ermee-omgaat)
+**Status:** nieuw
+**Bron:** ManagementSite (Bert Overbeek) · 27 november 2026
+**Kern:** Overbeek onderscheidt taak-, proces-, relatie- en statusconflict, elk met een eigen aanpak, en wijst op de rol van omstanders. Praktijkadvies, geen eigen onderzoek; leunt op Karen Jehn (eerste drie typen) en Bendersky en Hays (status), niet zelf gelezen.
+
+## 2026-12-06 — [The True Story Behind "Leaders Eat Last"](https://simonsinek.com/stories/the-true-story-behind-leaders-eat-last)
+**Status:** nieuw
+**Bron:** Gevolgde auteur Simon Sinek · 6 november 2026
+**Kern:** Persoonlijk verhaal over Afghanistan en de "Go on"-reactie van een viersterrenofficier, als beeld van hoe een leider reageert op iemand die het moeilijk heeft. Geen onderzoek of bronnen, op eigen commerciële site.

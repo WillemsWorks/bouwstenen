@@ -48,3 +48,8 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Bron:** McKinsey Quarterly (Manish Chopra) · 5 november 2026
 **Kern:** Chopra stelt dat leiders in tijden van volatiliteit en AI-onzekerheid houvast vinden in innerlijke praktijk, los van religie. Hij onderscheidt vier kwaliteiten: karakter, beheersing van de geest, wijsheid en gelijkmoedigheid. Gelijkmoedigheid is geen passiviteit maar actieve rust: heldere richting geven en kritiek scheiden van vijandigheid. Hij koppelt aan elke kwaliteit één reflectievraag als zelfcheck.
 **Reden:** Opiniestuk zonder onderzoek; spirituele toon past minder bij de praktijk; niet interessant bevonden (review 16 nov).
+
+## 2026-12-06 — [More Than 1 in 4 U.S. Workers Report Frequent Burnout](https://www.gallup.com/workplace/716780/workers-report-frequent-burnout.aspx)
+**Status:** nieuw
+**Bron:** Gallup (Ryan Pendell) · 30 november 2026
+**Kern:** 29% van de Amerikaanse voltijdwerkers voelt zich zeer vaak of altijd opgebrand (Gallup Panel, 21.648 werknemers, 5 tot 19 augustus 2026). Managers melden het vaker (32%) dan leiders (29%) en medewerkers zonder leidinggevende rol (27%). Betrokken medewerkers hebben 67% minder kans op burn-out. Alleen VS-data.
