@@ -1,0 +1,31 @@
+> **Intern werkdocument van Paul Willems (WillemsWorks) — niet bedoeld om extern te delen.** Dit bestand staat in een openbare repository omdat de Bouwstenen-site daaruit wordt gepubliceerd. Deel of hergebruik het niet zonder toestemming.
+
+# Bereikbaarheid van digestbronnen
+
+*Bijgehouden door de wekelijkse digest-taak en nagelopen in de maandelijkse catch-up. Regels: zie `instructies/weekly-digest.md`, "Toegang tot bronnen en bronnenbeheer". Eerste meting: 6 en 7 december 2026 (digest week 49, in een chat).*
+
+Uitkomsten: **ok** = leesbaar met datums · **zonder datums** = leesbaar, maar datums ontbreken · **leeg** = geen artikelen zichtbaar · **fout** = client_error/geblokkeerd · **robots** = robots.txt weigert · **muur** = betaal- of browsercontrole.
+
+| Bron | Geprobeerde URL | Uitkomst 2026-12-06 | Status |
+|---|---|---|---|
+| ManagementSite | managementsite.nl | ok | goed |
+| Installatie.nl | installatie.nl/categorie/nieuws/ | ok (de pagina /nieuws/ gaf geen artikelen) | goed, gebruik de categoriepagina |
+| Solar Magazine | solarmagazine.nl | ok | goed |
+| BCG | bcg.com/publications | ok | goed |
+| Gallup | gallup.com/topic/workplace.aspx | ok (workplace/topic/news.aspx: fout; gallup.com/workplace: zonder datums) | goed, gebruik topic/workplace.aspx |
+| Simon Sinek | simonsinek.com | ok | goed |
+| McKinsey | mckinsey.com/featured-insights/latest-thinking | fout | let op |
+| Techniek Nederland | technieknederland.nl/nieuws/ | fout | let op |
+| MT/Sprout | mt.nl, mtsprout.nl/author/remcoclaassen | fout | let op |
+| AI Report | aireport.email | robots | let op; vaste bron, Paul luistert zelf |
+| Energeia | energeia.nl | robots | let op |
+| Emerce | emerce.nl | muur (browsercontrole) | let op |
+| MIT Sloan Management Review | sloanreview.mit.edu | zonder datums, oude inhoud | let op |
+| Deloitte Insights | deloitte.com/global/en/insights.html | zonder datums | let op |
+| Jitske Kramer | jitskekramer.substack.com | leeg (oude kopie) | let op |
+| Erin Meyer | erinmeyer.com | leeg | let op |
+| Marcus Buckingham | marcusbuckingham.com | leeg | let op |
+
+Eerdere run op 6 december 2026 (geplande taak): alle pagina's mislukten omdat de toestemming voor WebFetch onbeantwoord bleef. Dat telt niet als fout van de bron.
+
+Status "let op" = eenmaal niet bruikbaar. "Onder verdenking" volgt bij twee runs achter elkaar niet bruikbaar.
