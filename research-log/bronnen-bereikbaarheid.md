@@ -14,6 +14,7 @@ Uitkomsten: **ok** = leesbaar met datums · **zonder datums** = leesbaar, maar d
 | BCG | bcg.com/publications | ok | goed |
 | Gallup | gallup.com/topic/workplace.aspx | ok (workplace/topic/news.aspx: fout; gallup.com/workplace: zonder datums) | goed, gebruik topic/workplace.aspx |
 | Simon Sinek | simonsinek.com | ok | goed |
+| Deborah Nas | deborahnas.com/blog-innovatie-technologie-trends | ok, maar datums alleen dag en maand, zonder jaar (hoofdsite deborahnas.com: leesbaar, toont geen blogposts) | goed, jaar uit de posttekst of paginabron bevestigen |
 | McKinsey | mckinsey.com/featured-insights/latest-thinking | fout | let op |
 | Techniek Nederland | technieknederland.nl/nieuws/ | fout | let op |
 | MT/Sprout | mt.nl, mtsprout.nl/author/remcoclaassen | fout | let op |
