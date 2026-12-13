@@ -63,3 +63,8 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Bron:** Installatie.nl (Tessa Nederhoff), onderzoek CBS en RVO · 11 november 2026
 **Kern:** RVO analyseerde 1.635 ISDE-facturen (steekproef CBS). Inflatiegecorrigeerd daalde de prijs incl. installatie 2023-2025 met 14%, de kale apparaatprijs bleef vrijwel gelijk; lucht-water van 6.100 naar 5.200 euro (prijspeil 2021). Meest aangevraagde model 47% goedkoper. ISDE-aanvragen van 101.883 naar 73.309.
 **Opmerking:** Paul (22 nov): zeker interessant, wil er mogelijk een blog over schrijven, misschien meer dan één stuk; hij is er zelf veel mee bezig geweest (zie backlog).
+
+## 2026-12-13 — [Miljoenensubsidie voor warmtepompinnovatie: levensduurkosten halveren](https://www.installatie.nl/nieuws/miljoenensubsidie-voor-warmtepompinnovatie-levensduurkosten-halveren/)
+**Status:** nieuw
+**Bron:** Installatie.nl · 11 december 2026
+**Kern:** Vervolg op het TCO 0.500-plan (in november afgewezen als ambitie zonder budget): nu 4 miljoen euro RVO-subsidie, programma van 7,2 miljoen, vier jaar vanaf begin 2027, circa 20 praktijkprojecten.

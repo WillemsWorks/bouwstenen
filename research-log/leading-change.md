@@ -63,3 +63,8 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Status:** nieuw
 **Bron:** BCG (Rafiq, Ellmer e.a.) · 13 november 2026
 **Kern:** BCG pleit ervoor medewerkers bij verandering te segmenteren in persona’s, net zoals je klanten segmenteert. BCG stelt dat bedrijven die mensgericht veranderen 15% beter presteren op aandeelhoudersrendement dan vergelijkbare bedrijven; steekproef en methode noemt het artikel niet. De kern is ‘change distance’: leiders onderschatten wat medewerkers nodig hebben en overschatten de slaagkans, waardoor generieke communicatie en training tekortschieten. In de fusie van Allegiant en Sun Country werden 9.300 medewerkers in tien persona’s ingedeeld, elk met eigen interventies.
+
+## 2026-12-13 — [Stop Describing Your Culture. Start Practicing It.](https://www.bcg.com/publications/2026/change-culture-with-daily-practices)
+**Status:** nieuw
+**Bron:** BCG (Owings, Werner, Veken, Noldin) · 10 december 2026
+**Kern:** Cultuur is het patroon van herhaalde gewoonten; stop eerst hinderende gewoonten en voer dan concrete in rond prioriteren, besluiten, aanspreekbaarheid en leren. Cijfers komen uit een BCG-enquête van 2024 en zijn niet overgenomen.

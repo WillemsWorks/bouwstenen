@@ -30,3 +30,22 @@ Uitkomsten: **ok** = leesbaar met datums · **zonder datums** = leesbaar, maar d
 Eerdere run op 6 december 2026 (geplande taak): alle pagina's mislukten omdat de toestemming voor WebFetch onbeantwoord bleef. Dat telt niet als fout van de bron.
 
 Status "let op" = eenmaal niet bruikbaar. "Onder verdenking" volgt bij twee runs achter elkaar niet bruikbaar.
+
+## Run 13 december 2026 (digest week 50, geplande taak)
+
+Meerdere eerste pogingen mislukten omdat niemand de WebFetch-toestemming kon geven; links uit zoekresultaten konden deels wel worden geopend. Een toestemmingsweigering telt niet als fout van de bron.
+
+| Bron | Geopende URL | Uitkomst 2026-12-13 | Status |
+|---|---|---|---|
+| ManagementSite | managementsite.nl | ok | goed |
+| Installatie.nl | installatie.nl/categorie/nieuws/ | ok | goed |
+| Solar Magazine | solarmagazine.nl | ok | goed |
+| BCG | bcg.com/publications | ok | goed |
+| Techniek Nederland | artikelpagina via zoekresultaat | ok | goed via artikellink |
+| Gallup | gallup.com/workplace/insights.aspx | zonder datums (topic/workplace.aspx: geen toestemming) | goed, niet opnieuw beoordeeld |
+| Steve Blank | steveblank.com | ok | goed |
+| Marcus Sheridan | marcussheridan.com | zonder datums | let op |
+| Emerce | emerce.nl (artikel) | muur (browsercontrole) | onder verdenking |
+| MIT Sloan Management Review | sloanreview.mit.edu (artikel) | robots | onder verdenking |
+
+Niet geopend deze run: McKinsey, Deloitte, MT/Sprout, AI Report, Energeia, Motivaction, Market Response, Locatus, TVVL, Warmtepompen.nl.
