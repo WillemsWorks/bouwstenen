@@ -38,3 +38,9 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Bron:** McKinsey & Company · 5 november 2026
 **Kern:** Partners leveren gemiddeld zo’n 60% van de omzet van softwareleveranciers, maar twee op de drie leveranciers zien tekorten in kanaalcapaciteiten. Omdat AI-omzet afhangt van gebruik en meetbare uitkomsten, moeten partners vroeg meedenken in co-design en verantwoordelijk blijven tot en met adoptie. Beloning verschuift van eenmalige verkoop naar doorlopend gebruik. McKinsey schat dat AI de kanaalproductiviteit met 30 tot 45% kan verhogen.
 **Reden:** Gaat over softwareleveranciers; sluit niet aan op het werk van Paul; cijfers zijn potentie uit eigen McKinsey-use cases (review 16 nov).
+
+## 2026-12-20 — [Is Your Sales Team Built for the AI Era?](https://hbr.org/2026/12/is-your-sales-team-built-for-the-ai-era)
+**Status:** nieuw — ⚠️ niet volledig gelezen (betaalmuur)
+**Bron:** Harvard Business Review (Chartier, Chung, Lun Plotkin, Valdivieso) · 9 december 2026
+**Kern:** Alleen samenvatting en eerste alinea zichtbaar. Stelling: als AI-agents prospectie en administratie overnemen, gaat verkoop meer over diagnose van klantbehoefte, vertrouwen en complexe deals; werf op oordeelsvermogen en leg ervaringsleren vast in gezamenlijke klantgesprekken. Geen cijfers of databron zichtbaar. Niet in de digest opgenomen.
+

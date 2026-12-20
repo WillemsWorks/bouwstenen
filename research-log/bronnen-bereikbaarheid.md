@@ -49,3 +49,20 @@ Meerdere eerste pogingen mislukten omdat niemand de WebFetch-toestemming kon gev
 | MIT Sloan Management Review | sloanreview.mit.edu (artikel) | robots | onder verdenking |
 
 Niet geopend deze run: McKinsey, Deloitte, MT/Sprout, AI Report, Energeia, Motivaction, Market Response, Locatus, TVVL, Warmtepompen.nl.
+
+## Run 20 december 2026 (digest week 51, geplande taak)
+
+Directe pagina's (homepages, nieuwsoverzichten) waren niet te openen: de WebFetch-toestemming bleef onbeantwoord. Alleen links uit zoekresultaten waren leesbaar. Een toestemmingsweigering telt niet als fout van de bron.
+
+| Bron | Geopende URL | Uitkomst 2026-12-20 | Status |
+|---|---|---|---|
+| Solar Magazine | solarmagazine.nl/laatste-nieuws (via zoekresultaat) | ok, met datums | goed |
+| HBR | hbr.org/2026/12/is-your-sales-team-built-for-the-ai-era | betaalmuur (alleen samenvatting) | zoals bekend |
+| MT/Sprout | mtsprout.nl must-reads week 50 | alleen roundup, geen volledige artikelen | let op |
+| Emerce | emerce.nl/opinie/column-2027-... | muur (browsercontrole) | onder verdenking |
+| Techniek Nederland | technieknederland.nl/nieuwsberichten/... | client_error | let op |
+| Installatie.nl | artikelpagina via zoekresultaat | ok (artikel van 20 oktober) | goed |
+| BCG | bcg.com/publications/2026/... (via zoekresultaat) | ok, maar artikel van maart | goed |
+
+Niet geopend deze run (geen toestemming, niet via zoekresultaat gevonden): ManagementSite-homepage, Gallup-overzicht, McKinsey-overzicht, Deloitte, MIT Sloan, AI Report, Energeia, TVVL, Warmtepompen.nl, Motivaction, Market Response, Locatus, Korn Ferry, CCL, Accenture.
+
