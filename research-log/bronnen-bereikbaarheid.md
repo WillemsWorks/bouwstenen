@@ -66,3 +66,19 @@ Directe pagina's (homepages, nieuwsoverzichten) waren niet te openen: de WebFetc
 
 Niet geopend deze run (geen toestemming, niet via zoekresultaat gevonden): ManagementSite-homepage, Gallup-overzicht, McKinsey-overzicht, Deloitte, MIT Sloan, AI Report, Energeia, TVVL, Warmtepompen.nl, Motivaction, Market Response, Locatus, Korn Ferry, CCL, Accenture.
 
+
+## Run 27 december 2026 (digest week 52, geplande taak)
+
+Directe pagina's waren grotendeels niet te openen: de WebFetch-toestemming bleef onbeantwoord (PROVENANCE_REQUIRED). Links uit zoekresultaten waren wel leesbaar. Een toestemmingsweigering telt niet als fout van de bron.
+
+| Bron | Geopende URL | Uitkomst 2026-12-27 | Status |
+|---|---|---|---|
+| Kotter Inc. | kotterinc.com/category/type/blog | ok, met datums | goed |
+| Gallup | gallup.com/workplace/717773/... (via zoekresultaat) | ok, met datums en methode | goed |
+| Solar Magazine | solarmagazine.nl/nieuws-zonne-energie/i45564/... (via zoekresultaat) | ok, maar al in digest week 50 via Installatie.nl | goed |
+| Installatie.nl | artikelen via zoekresultaat | ok, maar alle gevonden artikelen ouder dan 14 dagen | goed |
+| Techniek Nederland | nieuws- en persberichten via zoekresultaat | ok, maar ouder dan 14 dagen (26 oktober, 25 juni) | goed |
+| BCG | bcg.com/publications/2026/why-ai-change-... | ok, maar artikel van mei | goed |
+| Amy Edmondson, Gallup-overzicht, ManagementSite-homepage, Installatie.nl-overzicht, Solar Magazine-overzicht, BCG-overzicht | directe pagina's | geen toestemming (niet beoordeeld) | n.v.t. |
+
+Niet geopend deze run: HBR, McKinsey, Deloitte, MIT Sloan, MT/Sprout, Emerce, AI Report, Energeia, TVVL, Warmtepompen.nl, Motivaction, Market Response, Locatus, Korn Ferry, CCL, Accenture. Gartner staat niet op de bronnenlijst en is niet geopend.

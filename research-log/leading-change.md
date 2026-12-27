@@ -68,3 +68,8 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Status:** nieuw
 **Bron:** BCG (Owings, Werner, Veken, Noldin) · 10 december 2026
 **Kern:** Cultuur is het patroon van herhaalde gewoonten; stop eerst hinderende gewoonten en voer dan concrete in rond prioriteren, besluiten, aanspreekbaarheid en leren. Cijfers komen uit een BCG-enquête van 2024 en zijn niet overgenomen.
+
+## 2026-12-27 — [How 30 Years of Research Has Evolved Kotter's 8 Steps](https://www.kotterinc.com/how-30-years-of-research-has-evolved-kotters-8-steps/)
+**Status:** nieuw
+**Bron:** Kotter Inc. (Gaurav Gupta) · 30 november 2026 (gevolgde auteur, venster 30 dagen)
+**Kern:** Blog van het eigen bureau, geen nieuwe data. Vier verschuivingen sinds 1995: iteratief gebruik in plaats van checklist, meer leiders in de coalitie, burning ambition in plaats van burning platform bij innovatiegedreven verandering, en meerdere teamvisies met peer-to-peer communicatie.

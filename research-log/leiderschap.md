@@ -53,3 +53,8 @@ Na bespreking wordt de status bijgewerkt naar `verwerkt` of `afgewezen`.
 **Status:** nieuw
 **Bron:** Gallup (Ryan Pendell) · 30 november 2026
 **Kern:** 29% van de Amerikaanse voltijdwerkers voelt zich zeer vaak of altijd opgebrand (Gallup Panel, 21.648 werknemers, 5 tot 19 augustus 2026). Managers melden het vaker (32%) dan leiders (29%) en medewerkers zonder leidinggevende rol (27%). Betrokken medewerkers hebben 67% minder kans op burn-out. Alleen VS-data.
+
+## 2026-12-27 — [Managers Communicate Less Than They Think](https://www.gallup.com/workplace/717773/communicate-less-think.aspx)
+**Status:** nieuw
+**Bron:** Gallup (Megan Evans, Ryan Pendell) · 20 december 2026
+**Kern:** Managers beoordelen zichzelf op alle vijf managementpraktijken hoger dan medewerkers (41% tegen 19% sterk eens dat managers prioriteiten helpen stellen; 44% tegen 26% bij heldere communicatie van bedrijfsprioriteiten). Slechts 46% van de medewerkers weet sterk wat er van hen verwacht wordt, tegen 61% in januari 2015. Gallup Panel, 21.648 Amerikaanse werknemers, 5 tot 19 augustus 2026; managers zijn niet aan hun eigen team gekoppeld. Alleen VS-data.
